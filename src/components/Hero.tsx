@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { ArrowRight, Music, Code, Briefcase } from 'lucide-react';
 
@@ -8,7 +7,7 @@ const Hero = () => {
       {/* Abstract shapes in background */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-primary/20 blur-3xl animate-float"></div>
-        <div className="absolute bottom-1/3 right-1/3 w-80 h-80 rounded-full bg-secondary/20 blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute bottom-1/3 right-1/3 w-80 h-80 rounded-full bg-accent/20 blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
       </div>
       
       <div className="container mx-auto px-4 py-32 relative z-10">

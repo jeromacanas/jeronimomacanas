@@ -6,12 +6,12 @@ const MusicPlayer = () => {
   return (
     <div className="w-full bg-muted rounded-xl p-1">
       <div className="flex items-center space-x-4 p-4">
-        <button className="w-12 h-12 rounded-full bg-primary flex items-center justify-center hover:bg-primary/90 transition-colors">
-          <Play size={20} fill="white" className="ml-1" />
+        <button className="w-12 h-12 rounded-full bg-accent flex items-center justify-center hover:bg-accent/90 transition-colors">
+          <Play size={20} fill="black" className="ml-1" />
         </button>
         <div className="flex-1">
           <div className="h-2 bg-background rounded-full overflow-hidden">
-            <div className="h-full bg-primary w-[60%] rounded-full"></div>
+            <div className="h-full bg-accent w-[60%] rounded-full"></div>
           </div>
           <div className="flex justify-between mt-2 text-xs text-foreground/60">
             <span>2:14</span>
