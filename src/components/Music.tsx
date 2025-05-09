@@ -1,27 +1,6 @@
 
 import React from 'react';
-import { Play, Headphones, Music2 } from 'lucide-react';
-
-const MusicPlayer = () => {
-  return (
-    <div className="w-full bg-muted rounded-xl p-1">
-      <div className="flex items-center space-x-4 p-4">
-        <button className="w-12 h-12 rounded-full bg-accent flex items-center justify-center hover:bg-accent/90 transition-colors">
-          <Play size={20} fill="black" className="ml-1" />
-        </button>
-        <div className="flex-1">
-          <div className="h-2 bg-background rounded-full overflow-hidden">
-            <div className="h-full bg-accent w-[60%] rounded-full"></div>
-          </div>
-          <div className="flex justify-between mt-2 text-xs text-foreground/60">
-            <span>2:14</span>
-            <span>3:45</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-};
+import { Headphones, Music2 } from 'lucide-react';
 
 const Music = () => {
   return (
@@ -40,8 +19,16 @@ const Music = () => {
                 music fuels my creativity and grounds me in the human experience.
               </p>
               
-              <div className="space-y-4 mb-8">
-                <MusicPlayer />
+              <div className="mb-8 rounded-xl overflow-hidden">
+                <iframe 
+                  width="100%" 
+                  height="520" 
+                  scrolling="no" 
+                  frameBorder="no" 
+                  src="https://www.reverbnation.com/widget_code/html_widget/Album_28198?widget_id=55&pwc[included_songs]=1&context_type=album" 
+                  className="w-full"
+                  title="Jerónimo's Music"
+                ></iframe>
               </div>
               
               <a href="#" className="button-primary flex items-center justify-center gap-2 md:w-max">
