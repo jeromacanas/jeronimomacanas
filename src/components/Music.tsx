@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Play, Headphones } from 'lucide-react';
+import { Play, Headphones, Music2 } from 'lucide-react';
 
 const MusicPlayer = () => {
   return (
@@ -52,7 +52,7 @@ const Music = () => {
             
             <div className="md:w-1/2 mt-12 md:mt-0 grid grid-cols-2 gap-4">
               <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center p-6">
-                <Music size={48} className="text-primary" />
+                <Music2 size={48} className="text-primary" />
               </div>
               <div className="aspect-square rounded-xl bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center p-6">
                 <Headphones size={48} className="text-accent" />
