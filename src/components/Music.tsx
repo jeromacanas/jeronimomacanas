@@ -51,8 +51,12 @@ const Music = () => {
             </div>
             
             <div className="md:w-1/2 mt-12 md:mt-0 grid grid-cols-2 gap-4">
-              <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center p-6">
-                <Music2 size={48} className="text-primary" />
+              <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center p-6 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1618160702438-9b02ab6515c9" 
+                  alt="Music performance" 
+                  className="w-full h-full object-cover rounded-lg"
+                />
               </div>
               <div className="aspect-square rounded-xl bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center p-6">
                 <Headphones size={48} className="text-accent" />

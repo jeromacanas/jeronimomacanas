@@ -1,5 +1,7 @@
+
 import React from 'react';
 import { ArrowRight, Music, Code, Briefcase } from 'lucide-react';
+import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
 
 const Hero = () => {
   return (
@@ -12,6 +14,14 @@ const Hero = () => {
       
       <div className="container mx-auto px-4 py-32 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
+          {/* Avatar */}
+          <div className="flex justify-center mb-8">
+            <Avatar className="h-32 w-32 border-4 border-primary animate-fade-in shadow-lg">
+              <AvatarImage src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952" alt="Jerónimo Macanás" />
+              <AvatarFallback className="text-3xl">JM</AvatarFallback>
+            </Avatar>
+          </div>
+          
           <div className="flex justify-center space-x-6 mb-8">
             <div className="w-16 h-16 rounded-full bg-muted flex items-center justify-center animate-fade-in" style={{ animationDelay: '0.2s' }}>
               <Briefcase size={32} className="text-primary" />
