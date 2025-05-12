@@ -1,7 +1,10 @@
+
 import React from 'react';
 import { Headphones, Music2 } from 'lucide-react';
+
 const Music = () => {
-  return <section id="music" className="py-24 bg-gradient-to-b from-background/95 to-background">
+  return (
+    <section id="music" className="py-24 bg-gradient-to-b from-background/95 to-background">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row gap-12">
@@ -19,16 +22,22 @@ const Music = () => {
               <div className="mb-8 rounded-xl overflow-hidden">
                 <iframe width="100%" height="520" scrolling="no" frameBorder="no" src="https://www.reverbnation.com/widget_code/html_widget/Album_28198?widget_id=55&pwc[included_songs]=1&context_type=album" className="w-full" title="Jerónimo's Music"></iframe>
               </div>
-              
-              
             </div>
             
             <div className="md:w-1/2 mt-12 md:mt-0 grid grid-cols-2 gap-4">
-              <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center p-6 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1618160702438-9b02ab6515c9" alt="Music performance" className="w-full h-full object-cover rounded-lg" />
+              <div className="aspect-square rounded-xl overflow-hidden">
+                <img 
+                  src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jeromusic1.jpg" 
+                  alt="Jerónimo performing music" 
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <div className="aspect-square rounded-xl bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center p-6">
-                <Headphones size={48} className="text-accent" />
+              <div className="aspect-square rounded-xl overflow-hidden">
+                <img 
+                  src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//jeromusic2.jpg" 
+                  alt="Jerónimo music performance" 
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center col-span-2">
                 <p className="text-xl md:text-2xl font-heading text-center px-6">
@@ -39,6 +48,8 @@ const Music = () => {
           </div>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default Music;
