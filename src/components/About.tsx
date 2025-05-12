@@ -37,7 +37,7 @@ const About = () => {
               <Card className="overflow-hidden border-4 border-muted/30 shadow-xl hover:shadow-2xl transition-all duration-500">
                 <CardContent className="p-0">
                   <img 
-                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158" 
+                    src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jero_Main.JPG" 
                     alt="Jerónimo Macanás" 
                     className="w-full aspect-square object-cover"
                   />

@@ -17,7 +17,7 @@ const Hero = () => {
           {/* Avatar */}
           <div className="flex justify-center mb-8">
             <Avatar className="h-32 w-32 border-4 border-primary animate-fade-in shadow-lg">
-              <AvatarImage src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952" alt="Jerónimo Macanás" />
+              <AvatarImage src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jero_Main.JPG" alt="Jerónimo Macanás" />
               <AvatarFallback className="text-3xl">JM</AvatarFallback>
             </Avatar>
           </div>
