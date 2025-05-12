@@ -5,20 +5,18 @@ import { ArrowRight, Music, Code, Briefcase } from 'lucide-react';
 const Hero = () => {
   return (
     <section className="min-h-screen flex flex-col justify-center relative overflow-hidden pt-16">
-      {/* Abstract shapes in background */}
+      {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-primary/20 blur-3xl animate-float"></div>
-        <div className="absolute bottom-1/3 right-1/3 w-80 h-80 rounded-full bg-accent/20 blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
-      </div>
-      
-      {/* Hero Banner Image */}
-      <div className="w-full h-[30vh] md:h-[40vh] relative mb-8 overflow-hidden z-10">
         <img 
           src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jero_Google.JPG" 
           alt="Jerónimo Macanás" 
           className="w-full h-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/30"></div>
+        
+        {/* Abstract shapes in background */}
+        <div className="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-primary/20 blur-3xl animate-float"></div>
+        <div className="absolute bottom-1/3 right-1/3 w-80 h-80 rounded-full bg-accent/20 blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
       </div>
       
       <div className="container mx-auto px-4 py-8 md:py-16 relative z-10">
