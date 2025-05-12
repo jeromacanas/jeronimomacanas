@@ -31,7 +31,7 @@ const Header = () => {
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         <a href="#" className="text-2xl font-bold text-foreground">
-          <span className="text-accent">J</span>erónimo
+          <span className="text-accent">J</span>erónimo <span className="text-accent">M</span>acanás
         </a>
 
         {/* Desktop Navigation */}
