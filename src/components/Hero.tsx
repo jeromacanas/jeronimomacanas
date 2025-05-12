@@ -1,27 +1,28 @@
 
 import React from 'react';
 import { ArrowRight, Music, Code, Briefcase } from 'lucide-react';
-import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
 
 const Hero = () => {
   return (
-    <section className="hero-gradient min-h-screen flex flex-col justify-center relative overflow-hidden pt-16">
+    <section className="min-h-screen flex flex-col justify-center relative overflow-hidden pt-16">
       {/* Abstract shapes in background */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-primary/20 blur-3xl animate-float"></div>
         <div className="absolute bottom-1/3 right-1/3 w-80 h-80 rounded-full bg-accent/20 blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
       </div>
       
-      <div className="container mx-auto px-4 py-32 relative z-10">
+      {/* Hero Banner Image */}
+      <div className="w-full h-[30vh] md:h-[40vh] relative mb-8 overflow-hidden z-10">
+        <img 
+          src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jero_Google.JPG" 
+          alt="Jerónimo Macanás" 
+          className="w-full h-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+      </div>
+      
+      <div className="container mx-auto px-4 py-8 md:py-16 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          {/* Avatar */}
-          <div className="flex justify-center mb-8">
-            <Avatar className="h-32 w-32 border-4 border-primary animate-fade-in shadow-lg">
-              <AvatarImage src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jero_Main.JPG" alt="Jerónimo Macanás" />
-              <AvatarFallback className="text-3xl">JM</AvatarFallback>
-            </Avatar>
-          </div>
-          
           <div className="flex justify-center space-x-6 mb-8">
             <div className="w-16 h-16 rounded-full bg-muted flex items-center justify-center animate-fade-in" style={{ animationDelay: '0.2s' }}>
               <Briefcase size={32} className="text-primary" />
