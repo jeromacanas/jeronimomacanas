@@ -1,5 +1,5 @@
 
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 
 // Project data
@@ -56,8 +56,48 @@ const projects = [
 ];
 
 const Projects = () => {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    // Animate elements when they come into view
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-fade-in');
+          entry.target.classList.remove('opacity-0');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    if (sectionRef.current) {
+      const elements = sectionRef.current.querySelectorAll('.project-card');
+      elements.forEach((el, i) => {
+        // Add staggered delay
+        (el as HTMLElement).style.transitionDelay = `${i * 100}ms`;
+        observer.observe(el);
+      });
+    }
+
+    return () => {
+      if (sectionRef.current) {
+        const elements = sectionRef.current.querySelectorAll('.project-card');
+        elements.forEach(el => observer.unobserve(el));
+      }
+    };
+  }, []);
+
   return (
-    <section id="projects" className="py-24 bg-background">
+    <section id="projects" ref={sectionRef} className="py-24 bg-background relative">
+      {/* Animated background decorative elements */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute w-full h-full opacity-5">
+          <div className="absolute top-20 left-10 w-64 h-64 border border-primary/30 rounded-full"></div>
+          <div className="absolute bottom-40 right-20 w-80 h-80 border border-accent/30 rounded-full"></div>
+          <div className="absolute top-1/2 left-1/3 w-40 h-40 border border-secondary/30 rounded-full"></div>
+        </div>
+      </div>
+      
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-bold mb-4 font-heading">
@@ -68,21 +108,18 @@ const Projects = () => {
             {projects.map((project, index) => (
               <div 
                 key={project.id}
-                className={`card-hover rounded-xl p-6 bg-gradient-to-br border border-muted/20 ${project.gradient}`}
-                style={{ 
-                  animationDelay: `${index * 0.1}s`,
-                }}
+                className={`project-card opacity-0 card-hover rounded-xl p-6 bg-gradient-to-br border border-muted/20 ${project.gradient} transform transition-all duration-500 hover:scale-105 hover:shadow-lg`}
               >
                 <div className="h-full flex flex-col">
                   <h3 className="text-xl font-bold mb-3">{project.title}</h3>
                   <p className="text-foreground/70 mb-6 flex-grow">{project.description}</p>
                   <a 
                     href={project.link}
-                    className="flex items-center text-primary/90 hover:text-primary transition-colors gap-1 text-sm font-semibold mt-auto"
+                    className="flex items-center text-primary/90 hover:text-primary transition-colors gap-1 text-sm font-semibold mt-auto group"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Visit website <ExternalLink size={16} />
+                    Visit website <ExternalLink size={16} className="transform transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
                 </div>
               </div>
