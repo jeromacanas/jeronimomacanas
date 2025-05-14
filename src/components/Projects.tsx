@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ExternalLink } from 'lucide-react';
 
 // Project data
 const projects = [
@@ -9,42 +9,42 @@ const projects = [
     title: "Jump Discovery",
     description: "Hyper-personalized video discovery and content recommendations for streaming platforms.",
     gradient: "from-accent/20 to-primary/20",
-    link: "#"
+    link: "https://www.jumpdiscovery.com/"
   },
   {
     id: 2,
     title: "TagifyAI",
     description: "Automated video and image tagging powered by deep content understanding.",
     gradient: "from-primary/20 to-secondary/20",
-    link: "#"
+    link: "https://www.tagifyai.com/"
   },
   {
     id: 3,
     title: "Kuerify",
     description: "Real-time semantic metadata extraction from live and on-demand content.",
     gradient: "from-secondary/20 to-accent/30",
-    link: "#"
+    link: "https://kuerify.com/"
   },
   {
     id: 4,
     title: "Pulse Marketing AI",
     description: "AI-powered marketing strategy to drive engagement, retention, and ROI.",
     gradient: "from-accent/20 to-secondary/20",
-    link: "#"
+    link: "https://www.pulsemarketingai.com/"
   },
   {
     id: 5,
     title: "Rylei.ai",
     description: "Transform your documentation into intelligent AI assistants that provide instant, accurate answers—24/7.",
     gradient: "from-primary/20 to-accent/20",
-    link: "#"
+    link: "https://www.rylei.ai/"
   },
   {
     id: 6,
     title: "Hypermails.ai",
     description: "Supercharge your marketing outreach: discover companies, find contacts, generate AI-powered personalized emails, and launch campaigns in minutes.",
     gradient: "from-secondary/20 to-primary/20",
-    link: "#"
+    link: "https://hypermails.ai/"
   },
   {
     id: 7,
@@ -68,7 +68,7 @@ const Projects = () => {
             {projects.map((project, index) => (
               <div 
                 key={project.id}
-                className="card-hover rounded-xl p-6 bg-gradient-to-br border border-muted/20"
+                className={`card-hover rounded-xl p-6 bg-gradient-to-br border border-muted/20 ${project.gradient}`}
                 style={{ 
                   animationDelay: `${index * 0.1}s`,
                 }}
@@ -79,8 +79,10 @@ const Projects = () => {
                   <a 
                     href={project.link}
                     className="flex items-center text-primary/90 hover:text-primary transition-colors gap-1 text-sm font-semibold mt-auto"
+                    target="_blank"
+                    rel="noopener noreferrer"
                   >
-                    Learn more <ArrowRight size={16} />
+                    Visit website <ExternalLink size={16} />
                   </a>
                 </div>
               </div>
