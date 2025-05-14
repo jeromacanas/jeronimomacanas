@@ -1,41 +1,18 @@
 
-import React, { useState } from 'react';
-import { Mail, ArrowRight } from 'lucide-react';
+import React from 'react';
+import { Mail, Linkedin, Twitter, ArrowRight } from 'lucide-react';
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
   const { toast } = useToast();
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    message: ''
-  });
-  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
-  };
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    
-    // Simulate form submission
-    setTimeout(() => {
-      toast({
-        title: "Message sent!",
-        description: "Thank you for reaching out. I'll get back to you soon.",
-      });
-      
-      setFormData({
-        name: '',
-        email: '',
-        message: ''
-      });
-      
-      setIsSubmitting(false);
-    }, 1000);
+  const handleEmailClick = () => {
+    // Copy email to clipboard
+    navigator.clipboard.writeText("jeromacanas@gmail.com");
+    toast({
+      title: "Email copied!",
+      description: "Email address copied to clipboard.",
+    });
   };
 
   return (
@@ -44,64 +21,52 @@ const Contact = () => {
         <div className="max-w-6xl mx-auto">
           <div className="bg-gradient-to-br from-muted/30 to-muted/10 rounded-2xl p-8 md:p-12 border border-muted/20">
             <h2 className="text-3xl md:text-5xl font-bold mb-8 font-heading">
-              <span className="text-gradient">📬 Let's Build</span> Something Great
+              <span className="text-gradient">📬 Let's Connect</span> Get in Touch
             </h2>
             
             <p className="text-lg text-foreground/80 mb-8 max-w-2xl">
-              Whether it's a business idea, a musical collaboration, or a shared curiosity — I'd love to hear from you.
+              Whether it's a business idea, a musical collaboration, or a shared curiosity — I'd love to hear from you. Reach out through any of these channels.
             </p>
             
-            <form onSubmit={handleSubmit} className="max-w-2xl">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-foreground/70 mb-2">Name</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    required
-                    value={formData.name}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 bg-muted/50 border border-muted/30 rounded-lg focus:outline-none focus:border-primary/50 transition-colors"
-                  />
+            <div className="max-w-2xl space-y-8">
+              {/* Email Contact */}
+              <div onClick={handleEmailClick} className="flex items-center gap-4 p-4 bg-muted/20 rounded-lg cursor-pointer hover:bg-muted/40 transition-colors group">
+                <div className="p-3 rounded-full bg-primary/20">
+                  <Mail size={24} className="text-primary" />
                 </div>
-                
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-foreground/70 mb-2">Email</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    required
-                    value={formData.email}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 bg-muted/50 border border-muted/30 rounded-lg focus:outline-none focus:border-primary/50 transition-colors"
-                  />
+                  <h3 className="text-lg font-medium">Email</h3>
+                  <p className="text-foreground/70">jeromacanas@gmail.com</p>
                 </div>
+                <ArrowRight size={20} className="ml-auto text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
               
-              <div className="mb-6">
-                <label htmlFor="message" className="block text-sm font-medium text-foreground/70 mb-2">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  required
-                  rows={6}
-                  value={formData.message}
-                  onChange={handleChange}
-                  className="w-full px-4 py-3 bg-muted/50 border border-muted/30 rounded-lg focus:outline-none focus:border-primary/50 transition-colors"
-                ></textarea>
-              </div>
+              {/* LinkedIn */}
+              <a href="https://www.linkedin.com/in/jmacanas" target="_blank" rel="noopener noreferrer" 
+                 className="flex items-center gap-4 p-4 bg-muted/20 rounded-lg hover:bg-muted/40 transition-colors group">
+                <div className="p-3 rounded-full bg-[#0A66C2]/20">
+                  <Linkedin size={24} className="text-[#0A66C2]" />
+                </div>
+                <div>
+                  <h3 className="text-lg font-medium">LinkedIn</h3>
+                  <p className="text-foreground/70">linkedin.com/in/jmacanas</p>
+                </div>
+                <ArrowRight size={20} className="ml-auto text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
+              </a>
               
-              <button
-                type="submit"
-                disabled={isSubmitting}
-                className="button-primary flex items-center gap-2"
-              >
-                {isSubmitting ? 'Sending...' : 'Send Message'}
-                {!isSubmitting && <Mail size={18} />}
-              </button>
-            </form>
+              {/* Twitter/X */}
+              <a href="https://x.com/jeronimomacanas" target="_blank" rel="noopener noreferrer" 
+                 className="flex items-center gap-4 p-4 bg-muted/20 rounded-lg hover:bg-muted/40 transition-colors group">
+                <div className="p-3 rounded-full bg-[#1DA1F2]/20">
+                  <Twitter size={24} className="text-[#1DA1F2]" />
+                </div>
+                <div>
+                  <h3 className="text-lg font-medium">Twitter</h3>
+                  <p className="text-foreground/70">x.com/jeronimomacanas</p>
+                </div>
+                <ArrowRight size={20} className="ml-auto text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
