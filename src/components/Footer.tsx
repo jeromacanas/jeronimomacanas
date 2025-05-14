@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Linkedin, Instagram, Twitter, Youtube, ArrowUp } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 
 const Footer = () => {
   const scrollToTop = () => {
@@ -19,21 +19,6 @@ const Footer = () => {
           </div>
           
           <div className="flex flex-col items-center md:items-end">
-            <div className="flex space-x-6 mb-6">
-              <a href="#" className="text-foreground/60 hover:text-primary transition-colors">
-                <Linkedin size={24} />
-              </a>
-              <a href="#" className="text-foreground/60 hover:text-primary transition-colors">
-                <Instagram size={24} />
-              </a>
-              <a href="#" className="text-foreground/60 hover:text-primary transition-colors">
-                <Twitter size={24} />
-              </a>
-              <a href="#" className="text-foreground/60 hover:text-primary transition-colors">
-                <Youtube size={24} />
-              </a>
-            </div>
-            
             <button 
               onClick={scrollToTop}
               className="w-10 h-10 rounded-full bg-muted/30 flex items-center justify-center hover:bg-primary/20 transition-colors"
