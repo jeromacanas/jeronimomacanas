@@ -1,6 +1,7 @@
 
 import React, { useEffect, useRef } from 'react';
 import { Headphones, Music2 } from 'lucide-react';
+import { Button } from './ui/button';
 
 const Music = () => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -85,7 +86,20 @@ const Music = () => {
               </p>
               
               <div className="mb-8 rounded-xl overflow-hidden shadow-lg transform transition-all duration-500 hover:shadow-xl opacity-0 animate-on-scroll">
-                <iframe width="100%" height="520" scrolling="no" frameBorder="no" src="https://www.reverbnation.com/widget_code/html_widget/Album_28198?widget_id=55&pwc[included_songs]=1&context_type=album" className="w-full" title="Jerónimo's Music"></iframe>
+                <div className="relative w-full">
+                  <iframe width="100%" height="520" scrolling="no" frameBorder="no" src="https://www.reverbnation.com/widget_code/html_widget/Album_28198?widget_id=55&pwc[included_songs]=1&context_type=album" className="w-full" title="Jerónimo's Music"></iframe>
+                  
+                  {/* Enhanced Listen Button */}
+                  <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2">
+                    <Button 
+                      className="bg-primary hover:bg-primary/90 text-black font-bold py-3 px-6 rounded-full shadow-glow flex items-center gap-2 text-base"
+                      size="lg"
+                    >
+                      <Headphones size={20} />
+                      Listen to My Music
+                    </Button>
+                  </div>
+                </div>
               </div>
             </div>
             
