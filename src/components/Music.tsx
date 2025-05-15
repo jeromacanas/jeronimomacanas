@@ -89,13 +89,13 @@ const Music = () => {
                 <div className="relative w-full">
                   <iframe width="100%" height="520" scrolling="no" frameBorder="no" src="https://www.reverbnation.com/widget_code/html_widget/Album_28198?widget_id=55&pwc[included_songs]=1&context_type=album" className="w-full" title="Jerónimo's Music"></iframe>
                   
-                  {/* Enhanced Listen Button */}
+                  {/* Enhanced Listen Button with better contrast */}
                   <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2">
                     <Button 
-                      className="bg-primary hover:bg-primary/90 text-black font-bold py-3 px-6 rounded-full shadow-glow flex items-center gap-2 text-base"
+                      className="bg-black hover:bg-black/90 text-white font-bold py-3 px-6 rounded-full shadow-glow border border-primary flex items-center gap-2 text-base"
                       size="lg"
                     >
-                      <Headphones size={20} />
+                      <Headphones size={20} className="text-primary" />
                       Listen to My Music
                     </Button>
                   </div>
