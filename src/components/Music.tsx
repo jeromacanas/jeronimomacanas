@@ -96,7 +96,7 @@ const Music = () => {
                       size="lg"
                     >
                       <Headphones size={20} className="text-primary" />
-                      Listen to My Music
+                      <span className="text-white">Listen to My Music</span>
                     </Button>
                   </div>
                 </div>
