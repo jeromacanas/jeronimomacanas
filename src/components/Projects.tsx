@@ -1,6 +1,6 @@
 
 import React, { useEffect, useRef } from 'react';
-import { ArrowRight, ExternalLink } from 'lucide-react';
+import { ArrowRight, ExternalLink, Rocket } from 'lucide-react';
 
 // Project data
 const projects = [
@@ -101,7 +101,10 @@ const Projects = () => {
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-bold mb-4 font-heading">
-            <span className="text-accent">🚀</span> What I'm Building
+            <span className="text-accent flex items-center gap-2">
+              <Rocket size={32} className="text-accent animate-float" />
+              What I'm Building
+            </span>
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">

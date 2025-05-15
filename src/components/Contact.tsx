@@ -21,7 +21,11 @@ const Contact = () => {
         <div className="max-w-6xl mx-auto">
           <div className="bg-gradient-to-br from-muted/30 to-muted/10 rounded-2xl p-8 md:p-12 border border-muted/20">
             <h2 className="text-3xl md:text-5xl font-bold mb-8 font-heading">
-              <span className="text-gradient">📬 Let's Connect</span> Get in Touch
+              <span className="text-gradient flex items-center gap-2">
+                <Mail size={32} className="text-accent animate-float" />
+                Let's Connect
+              </span>
+              Get in Touch
             </h2>
             
             <p className="text-lg text-foreground/80 mb-8 max-w-2xl">
