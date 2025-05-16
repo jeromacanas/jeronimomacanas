@@ -120,11 +120,11 @@ const Projects = () => {
               >
                 <div className="h-full flex flex-col">
                   {project.logo && (
-                    <div className="mb-4 h-20 flex items-center justify-center">
+                    <div className="mb-6 h-24 flex items-center justify-center">
                       <img 
                         src={project.logo} 
                         alt={`${project.title} logo`}
-                        className="h-14 w-auto object-contain filter grayscale invert" 
+                        className="h-12 w-auto object-contain filter grayscale invert opacity-90" 
                       />
                     </div>
                   )}
