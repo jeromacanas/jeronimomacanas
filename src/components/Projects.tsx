@@ -9,28 +9,32 @@ const projects = [
     title: "Jump Discovery",
     description: "Hyper-personalized video discovery and content recommendations for streaming platforms.",
     gradient: "from-accent/20 to-primary/20",
-    link: "https://www.jumpdiscovery.com/"
+    link: "https://www.jumpdiscovery.com/",
+    logo: "/lovable-uploads/bc7bc902-98bc-48e0-b219-361f87ee3d16.png"
   },
   {
     id: 2,
     title: "TagifyAI",
     description: "Automated video and image tagging powered by deep content understanding.",
     gradient: "from-primary/20 to-secondary/20",
-    link: "https://www.tagifyai.com/"
+    link: "https://www.tagifyai.com/",
+    logo: "/lovable-uploads/42c75443-80a1-485c-85e9-d30fffa3531d.png"
   },
   {
     id: 3,
     title: "Kuerify",
     description: "Real-time semantic metadata extraction from live and on-demand content.",
     gradient: "from-secondary/20 to-accent/30",
-    link: "https://kuerify.com/"
+    link: "https://kuerify.com/",
+    logo: "/lovable-uploads/131ee2d2-b358-43d2-9298-80f4f8e2ca05.png"
   },
   {
     id: 4,
     title: "Pulse Marketing AI",
     description: "AI-powered marketing strategy to drive engagement, retention, and ROI.",
     gradient: "from-accent/20 to-secondary/20",
-    link: "https://www.pulsemarketingai.com/"
+    link: "https://www.pulsemarketingai.com/",
+    logo: "/lovable-uploads/4b206c66-b20e-4fb9-a2af-8d5911624f71.png"
   },
   {
     id: 5,
@@ -114,6 +118,15 @@ const Projects = () => {
                 className={`project-card opacity-0 card-hover rounded-xl p-6 bg-gradient-to-br border border-muted/20 ${project.gradient} transform transition-all duration-500 hover:scale-105 hover:shadow-lg`}
               >
                 <div className="h-full flex flex-col">
+                  {project.logo && (
+                    <div className="mb-4 h-12 flex items-center">
+                      <img 
+                        src={project.logo} 
+                        alt={`${project.title} logo`}
+                        className="h-full max-h-10 object-contain filter grayscale invert" 
+                      />
+                    </div>
+                  )}
                   <h3 className="text-xl font-bold mb-3">{project.title}</h3>
                   <p className="text-foreground/70 mb-6 flex-grow">{project.description}</p>
                   <a 
