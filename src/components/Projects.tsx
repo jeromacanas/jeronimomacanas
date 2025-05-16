@@ -55,7 +55,8 @@ const projects = [
     title: "Jump Technologies",
     description: "The AI powerhouse behind all these products. Agentic systems for media, marketing, and enterprise automation.",
     gradient: "from-primary/20 to-secondary/20",
-    link: "#"
+    link: "#",
+    logo: "/lovable-uploads/cb032d95-a5e7-4790-85aa-da971e3403eb.png"
   }
 ];
 
@@ -119,15 +120,17 @@ const Projects = () => {
               >
                 <div className="h-full flex flex-col">
                   {project.logo && (
-                    <div className="mb-4 h-12 flex items-center">
+                    <div className="mb-4 h-16 flex items-center">
                       <img 
                         src={project.logo} 
                         alt={`${project.title} logo`}
-                        className="h-full max-h-10 object-contain filter grayscale invert" 
+                        className="h-full max-h-14 object-contain filter grayscale invert" 
                       />
                     </div>
                   )}
-                  <h3 className="text-xl font-bold mb-3">{project.title}</h3>
+                  {!project.logo && (
+                    <h3 className="text-xl font-bold mb-3">{project.title}</h3>
+                  )}
                   <p className="text-foreground/70 mb-6 flex-grow">{project.description}</p>
                   <a 
                     href={project.link}
