@@ -19,7 +19,7 @@ const projects = [
     gradient: "from-primary/20 to-secondary/20",
     link: "https://www.tagifyai.com/",
     logo: "/lovable-uploads/42c75443-80a1-485c-85e9-d30fffa3531d.png",
-    logoClass: "h-20" // Added logoClass for TagifyAI logo
+    logoClass: "h-24" // Increased from h-20 to h-24 for TagifyAI logo
   },
   {
     id: 3,
