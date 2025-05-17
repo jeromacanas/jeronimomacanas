@@ -18,7 +18,8 @@ const projects = [
     description: "Automated video and image tagging powered by deep content understanding.",
     gradient: "from-primary/20 to-secondary/20",
     link: "https://www.tagifyai.com/",
-    logo: "/lovable-uploads/42c75443-80a1-485c-85e9-d30fffa3531d.png"
+    logo: "/lovable-uploads/42c75443-80a1-485c-85e9-d30fffa3531d.png",
+    logoClass: "h-20" // Added logoClass for TagifyAI logo
   },
   {
     id: 3,
