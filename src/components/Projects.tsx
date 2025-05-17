@@ -11,7 +11,7 @@ const projects = [
     gradient: "from-accent/20 to-primary/20",
     link: "https://www.jumpdiscovery.com/",
     logo: "/lovable-uploads/bc7bc902-98bc-48e0-b219-361f87ee3d16.png",
-    logoClass: "h-16" // Special class for Jump Discovery logo
+    logoClass: "h-20" // Increased from h-16 to h-20 for Jump Discovery logo
   },
   {
     id: 2,
