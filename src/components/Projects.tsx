@@ -10,7 +10,8 @@ const projects = [
     description: "Hyper-personalized video discovery and content recommendations for streaming platforms.",
     gradient: "from-accent/20 to-primary/20",
     link: "https://www.jumpdiscovery.com/",
-    logo: "/lovable-uploads/bc7bc902-98bc-48e0-b219-361f87ee3d16.png"
+    logo: "/lovable-uploads/bc7bc902-98bc-48e0-b219-361f87ee3d16.png",
+    logoClass: "h-16" // Special class for Jump Discovery logo
   },
   {
     id: 2,
@@ -124,7 +125,7 @@ const Projects = () => {
                       <img 
                         src={project.logo} 
                         alt={`${project.title} logo`}
-                        className="h-12 w-auto object-contain filter grayscale invert opacity-90" 
+                        className={`w-auto object-contain filter grayscale invert opacity-90 ${project.logoClass || 'h-12'}`} 
                       />
                     </div>
                   )}
