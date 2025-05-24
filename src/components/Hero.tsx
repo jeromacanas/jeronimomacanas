@@ -1,4 +1,3 @@
-
 import React, { useEffect } from 'react';
 import { ArrowRight, Music, Code, Briefcase } from 'lucide-react';
 import { AspectRatio } from '@/components/ui/aspect-ratio';
@@ -31,7 +30,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="min-h-screen flex items-center relative overflow-hidden pt-16">
+    <section className="min-h-screen flex items-center relative overflow-hidden pt-4">
       {/* Animated background particles */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {[...Array(8)].map((_, i) => (
@@ -49,7 +48,7 @@ const Hero = () => {
         ))}
       </div>
       
-      <div className="container mx-auto px-4 py-8 relative z-10">
+      <div className="container mx-auto px-4 py-4 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           {/* Image Side */}
           <div className="relative order-2 lg:order-1">
