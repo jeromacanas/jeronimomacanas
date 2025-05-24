@@ -1,6 +1,5 @@
-
 import React from 'react';
-import { Mail, Linkedin, X, ArrowRight } from 'lucide-react';
+import { Mail, Linkedin, X, ArrowRight, Github } from 'lucide-react';
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
@@ -67,6 +66,19 @@ const Contact = () => {
                 <div>
                   <h3 className="text-lg font-medium">X</h3>
                   <p className="text-foreground/70">x.com/jeronimomacanas</p>
+                </div>
+                <ArrowRight size={20} className="ml-auto text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
+              </a>
+
+              {/* GitHub */}
+              <a href="https://github.com/jeromacanas" target="_blank" rel="noopener noreferrer" 
+                 className="flex items-center gap-4 p-4 bg-muted/20 rounded-lg hover:bg-muted/40 transition-colors group">
+                <div className="p-3 rounded-full bg-[#333333]/20">
+                  <Github size={24} className="text-[#333333]" />
+                </div>
+                <div>
+                  <h3 className="text-lg font-medium">GitHub</h3>
+                  <p className="text-foreground/70">github.com/jeromacanas</p>
                 </div>
                 <ArrowRight size={20} className="ml-auto text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
               </a>
