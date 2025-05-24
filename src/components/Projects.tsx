@@ -10,7 +10,7 @@ const projects = [
     gradient: "from-accent/20 to-primary/20",
     link: "https://www.jumpdiscovery.com/",
     logo: "/lovable-uploads/bc7bc902-98bc-48e0-b219-361f87ee3d16.png",
-    logoClass: "h-24" // Increased from h-20 to h-24 for Jump Discovery logo
+    logoClass: "h-40" // Increased from h-32 to h-40 for Jump Discovery logo
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const projects = [
     gradient: "from-primary/20 to-secondary/20",
     link: "https://www.tagifyai.com/",
     logo: "/lovable-uploads/42c75443-80a1-485c-85e9-d30fffa3531d.png",
-    logoClass: "h-24" // Increased from h-20 to h-24 for TagifyAI logo
+    logoClass: "h-48" // Increased from h-40 to h-48 for TagifyAI logo
   },
   {
     id: 3,
@@ -57,7 +57,8 @@ const projects = [
     description: "The AI powerhouse behind all these products. Agentic systems for media, marketing, and enterprise automation.",
     gradient: "from-primary/20 to-secondary/20",
     link: "#",
-    logo: "/lovable-uploads/cb032d95-a5e7-4790-85aa-da971e3403eb.png"
+    logo: "/lovable-uploads/cb032d95-a5e7-4790-85aa-da971e3403eb.png",
+    logoClass: "h-20" // Decreased from h-24 to h-20 for Jump Technologies logo
   }
 ];
 
@@ -121,16 +122,16 @@ const Projects = () => {
               >
                 <div className="h-full flex flex-col">
                   {project.logo && (
-                    <div className="mb-6 h-24 flex items-center justify-center">
+                    <div className="mb-6 h-32 flex items-center justify-center">
                       <img 
                         src={project.logo} 
                         alt={`${project.title} logo`}
-                        className={`w-auto object-contain filter grayscale invert opacity-90 ${project.logoClass || 'h-12'}`} 
+                        className={`w-auto object-contain filter brightness-0 invert opacity-100 ${project.logoClass || 'h-32'}`} 
                       />
                     </div>
                   )}
                   {!project.logo && (
-                    <h3 className="text-xl font-bold mb-3">{project.title}</h3>
+                    <h3 className={`text-2xl font-bold mb-3 ${project.title === "Hypermails.ai" || project.title === "Rylei.ai" ? "text-4xl" : "text-xl"}`}>{project.title}</h3>
                   )}
                   <p className="text-foreground/70 mb-6 flex-grow">{project.description}</p>
                   <a 
