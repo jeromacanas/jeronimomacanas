@@ -1,4 +1,3 @@
-
 import React, { useEffect, useRef } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -40,7 +39,7 @@ const About = () => {
       </div>
       
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="flex flex-col-reverse md:flex-row gap-8 mb-12 items-center">
             <div className="md:w-2/3">
               <h2 className="text-3xl md:text-5xl font-bold mb-8 font-heading opacity-0 animate-on-scroll transition-all duration-700">
