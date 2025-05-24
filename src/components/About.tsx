@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
+import { Briefcase, Cpu, Palette } from 'lucide-react';
 
 const About = () => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -81,19 +82,28 @@ const About = () => {
           
           <div className="pt-12 border-t border-border/30">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-              <div className="p-6 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors transform transition-all duration-300 hover:scale-105 opacity-0 animate-on-scroll" style={{ transitionDelay: '200ms' }}>
-                <h3 className="text-2xl font-bold text-accent mb-2">Business</h3>
-                <p className="text-foreground/70">20+ years of entrepreneurial experience building tech ventures</p>
+              <div className="p-6 rounded-xl bg-muted/30 hover:bg-muted/50 transition-all duration-500 transform hover:scale-105 hover:rotate-1 hover:shadow-[0_0_30px_rgba(255,156,85,0.2)] opacity-0 animate-on-scroll" style={{ transitionDelay: '200ms' }}>
+                <div className="flex justify-center mb-4">
+                  <Briefcase size={32} className="text-accent transform transition-transform duration-300 hover:scale-110" />
+                </div>
+                <h3 className="text-2xl font-bold text-accent mb-2 transform transition-transform duration-300 hover:scale-110">Business</h3>
+                <p className="text-foreground/70 transform transition-transform duration-300 hover:scale-105">20+ years of entrepreneurial experience building tech ventures</p>
               </div>
               
-              <div className="p-6 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors transform transition-all duration-300 hover:scale-105 opacity-0 animate-on-scroll" style={{ transitionDelay: '400ms' }}>
-                <h3 className="text-2xl font-bold text-primary mb-2">Technology</h3>
-                <p className="text-foreground/70">AI pioneer focused on practical applications that solve real problems</p>
+              <div className="p-6 rounded-xl bg-muted/30 hover:bg-muted/50 transition-all duration-500 transform hover:scale-105 hover:-rotate-1 hover:shadow-[0_0_30px_rgba(255,156,85,0.2)] opacity-0 animate-on-scroll" style={{ transitionDelay: '400ms' }}>
+                <div className="flex justify-center mb-4">
+                  <Cpu size={32} className="text-primary transform transition-transform duration-300 hover:scale-110" />
+                </div>
+                <h3 className="text-2xl font-bold text-primary mb-2 transform transition-transform duration-300 hover:scale-110">Technology</h3>
+                <p className="text-foreground/70 transform transition-transform duration-300 hover:scale-105">AI pioneer focused on practical applications that solve real problems</p>
               </div>
               
-              <div className="p-6 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors transform transition-all duration-300 hover:scale-105 opacity-0 animate-on-scroll" style={{ transitionDelay: '600ms' }}>
-                <h3 className="text-2xl font-bold text-secondary mb-2">Creativity</h3>
-                <p className="text-foreground/70">Musician and innovator who bridges the gap between art and technology</p>
+              <div className="p-6 rounded-xl bg-muted/30 hover:bg-muted/50 transition-all duration-500 transform hover:scale-105 hover:rotate-1 hover:shadow-[0_0_30px_rgba(255,156,85,0.2)] opacity-0 animate-on-scroll" style={{ transitionDelay: '600ms' }}>
+                <div className="flex justify-center mb-4">
+                  <Palette size={32} className="text-secondary transform transition-transform duration-300 hover:scale-110" />
+                </div>
+                <h3 className="text-2xl font-bold text-secondary mb-2 transform transition-transform duration-300 hover:scale-110">Creativity</h3>
+                <p className="text-foreground/70 transform transition-transform duration-300 hover:scale-105">Musician and innovator who bridges the gap between art and technology</p>
               </div>
             </div>
           </div>
