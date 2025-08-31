@@ -55,7 +55,7 @@ const Hero = () => {
             <div className="relative rounded-xl overflow-hidden shadow-2xl transform transition-all duration-500 hover:scale-[1.02] hover:shadow-glow">
               <AspectRatio ratio={4/3} className="bg-muted">
                 <img 
-                  src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jero_Google.JPG" 
+                  src="/JeroPicweb.png" 
                   alt="Jerónimo Macanás" 
                   className="w-full h-full object-cover object-center"
                 />
