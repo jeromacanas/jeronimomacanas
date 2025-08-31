@@ -103,24 +103,16 @@ const Music = () => {
               </div>
             </div>
             
-            <div className="md:w-1/2 mt-12 md:mt-0 grid grid-cols-2 gap-4">
-              <div className="aspect-square rounded-xl overflow-hidden opacity-0 animate-on-scroll transform transition-all duration-500 hover:scale-[1.03]">
-                <img 
-                  src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//Jeromusic1.jpg" 
-                  alt="Jerónimo performing music" 
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="aspect-square rounded-xl overflow-hidden opacity-0 animate-on-scroll transform transition-all duration-500 hover:scale-[1.03]">
-                <img 
-                  src="https://zcbqmfjjulcdeimtjblk.supabase.co/storage/v1/object/public/jeropics//jeromusic2.jpg" 
-                  alt="Jerónimo music performance" 
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="aspect-square rounded-xl bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center col-span-2 opacity-0 animate-on-scroll transform transition-all duration-500 hover:scale-[1.02]">
-                <p className="text-xl md:text-2xl font-heading text-center px-6">
+            <div className="md:w-1/2 mt-12 md:mt-0 flex flex-col justify-center">
+              <div className="rounded-xl bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center p-8 opacity-0 animate-on-scroll transform transition-all duration-500 hover:scale-[1.02] hover:shadow-xl">
+                <p className="text-xl md:text-2xl font-heading text-center">
                   "Music gives a soul to the universe, wings to the mind, flight to the imagination."
+                </p>
+              </div>
+              
+              <div className="mt-6 text-center opacity-0 animate-on-scroll" style={{ transitionDelay: '200ms' }}>
+                <p className="text-lg text-foreground/70 italic">
+                  — Where melody meets innovation —
                 </p>
               </div>
             </div>
