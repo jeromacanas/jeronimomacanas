@@ -57,56 +57,6 @@ const projects: Project[] = [
     preserveLogoColor: true,
     showTitle: true,
   },
-  {
-    id: 2,
-    title: "TagifyAI",
-    description: "Automated video and image tagging powered by deep content understanding.",
-    gradient: "from-primary/20 to-secondary/20",
-    link: "https://www.tagifyai.com/",
-    logo: "/lovable-uploads/42c75443-80a1-485c-85e9-d30fffa3531d.png",
-    logoClass: "h-48" // Increased from h-40 to h-48 for TagifyAI logo
-  },
-  {
-    id: 3,
-    title: "Kuerify",
-    description: "Real-time semantic metadata extraction from live and on-demand content.",
-    gradient: "from-secondary/20 to-accent/30",
-    link: "https://kuerify.com/",
-    logo: "/lovable-uploads/131ee2d2-b358-43d2-9298-80f4f8e2ca05.png"
-  },
-  {
-    id: 4,
-    title: "Pulse Marketing AI",
-    description: "AI-powered marketing strategy to drive engagement, retention, and ROI.",
-    gradient: "from-accent/20 to-secondary/20",
-    link: "https://www.pulsemarketingai.com/",
-    logo: "/lovable-uploads/4b206c66-b20e-4fb9-a2af-8d5911624f71.png"
-  },
-  {
-    id: 5,
-    title: "Rylei.ai",
-    description: "Transform your documentation into intelligent AI assistants that provide instant, accurate answers—24/7.",
-    gradient: "from-primary/20 to-accent/20",
-    link: "https://www.rylei.ai/",
-    titleClass: "text-4xl",
-  },
-  {
-    id: 6,
-    title: "Hypermails.ai",
-    description: "Supercharge your marketing outreach: discover companies, find contacts, generate AI-powered personalized emails, and launch campaigns in minutes.",
-    gradient: "from-secondary/20 to-primary/20",
-    link: "https://hypermails.ai/",
-    titleClass: "text-4xl",
-  },
-  {
-    id: 7,
-    title: "Jump Technologies",
-    description: "The AI company behind JUMP Discovery, VideoIntelligence, and the rest of the JUMP product suite.",
-    gradient: "from-primary/20 to-secondary/20",
-    link: "https://jumptechnologies.ai/",
-    logo: "/lovable-uploads/cb032d95-a5e7-4790-85aa-da971e3403eb.png",
-    logoClass: "h-20"
-  }
 ];
 
 const Projects = () => {
@@ -161,7 +111,7 @@ const Projects = () => {
             </span>
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
             {projects.map((project) => (
               <div 
                 key={project.id}
