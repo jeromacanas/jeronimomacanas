@@ -1,8 +1,20 @@
 import React, { useEffect, useRef } from 'react';
-import { ArrowRight, ExternalLink, Rocket } from 'lucide-react';
+import { ExternalLink, Rocket } from 'lucide-react';
 
-// Project data
-const projects = [
+type Project = {
+  id: number;
+  title: string;
+  description: string;
+  gradient: string;
+  link: string;
+  logo?: string;
+  logoClass?: string;
+  preserveLogoColor?: boolean;
+  showTitle?: boolean;
+  titleClass?: string;
+};
+
+const projects: Project[] = [
   {
     id: 1,
     title: "Jump Discovery",
@@ -10,7 +22,40 @@ const projects = [
     gradient: "from-accent/20 to-primary/20",
     link: "https://www.jumpdiscovery.com/",
     logo: "/lovable-uploads/bc7bc902-98bc-48e0-b219-361f87ee3d16.png",
-    logoClass: "h-40" // Increased from h-32 to h-40 for Jump Discovery logo
+    logoClass: "h-40"
+  },
+  {
+    id: 9,
+    title: "VideoIntelligence",
+    description: "Video alarm intelligence for alarm receiving centers. Filter false alarms, prioritize real threats from P0–P4, and explain every decision in the operator workflow.",
+    gradient: "from-primary/20 to-accent/20",
+    link: "https://videointelligence.es/",
+    logo: "/videointelligence-mark.png",
+    logoClass: "h-20 rounded-full",
+    preserveLogoColor: true,
+    showTitle: true,
+    titleClass: "text-3xl",
+  },
+  {
+    id: 8,
+    title: "Giggy",
+    description: "Personalized concert discovery for Madrid. Pick your artists, get matching shows, and go with people who share your taste.",
+    gradient: "from-secondary/20 to-primary/20",
+    link: "https://www.giggy.es/",
+    logo: "/giggy-logo.png",
+    logoClass: "h-16",
+    preserveLogoColor: true,
+  },
+  {
+    id: 10,
+    title: "Islas del Inglés",
+    description: "A primary-school English game for home. Kids practice listening, speaking, reading, writing, and grammar with Pico — matching what they're learning in class.",
+    gradient: "from-secondary/20 to-accent/20",
+    link: "https://islasdelingles.es/",
+    logo: "/islas-del-ingles.png",
+    logoClass: "h-24 rounded-2xl",
+    preserveLogoColor: true,
+    showTitle: true,
   },
   {
     id: 2,
@@ -42,23 +87,25 @@ const projects = [
     title: "Rylei.ai",
     description: "Transform your documentation into intelligent AI assistants that provide instant, accurate answers—24/7.",
     gradient: "from-primary/20 to-accent/20",
-    link: "https://www.rylei.ai/"
+    link: "https://www.rylei.ai/",
+    titleClass: "text-4xl",
   },
   {
     id: 6,
     title: "Hypermails.ai",
     description: "Supercharge your marketing outreach: discover companies, find contacts, generate AI-powered personalized emails, and launch campaigns in minutes.",
     gradient: "from-secondary/20 to-primary/20",
-    link: "https://hypermails.ai/"
+    link: "https://hypermails.ai/",
+    titleClass: "text-4xl",
   },
   {
     id: 7,
     title: "Jump Technologies",
-    description: "The AI powerhouse behind all these products. Agentic systems for media, marketing, and enterprise automation.",
+    description: "The AI company behind JUMP Discovery, VideoIntelligence, and the rest of the JUMP product suite.",
     gradient: "from-primary/20 to-secondary/20",
-    link: "#",
+    link: "https://jumptechnologies.ai/",
     logo: "/lovable-uploads/cb032d95-a5e7-4790-85aa-da971e3403eb.png",
-    logoClass: "h-20" // Decreased from h-24 to h-20 for Jump Technologies logo
+    logoClass: "h-20"
   }
 ];
 
@@ -115,23 +162,23 @@ const Projects = () => {
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
-            {projects.map((project, index) => (
+            {projects.map((project) => (
               <div 
                 key={project.id}
                 className={`project-card opacity-0 card-hover rounded-xl p-6 bg-gradient-to-br border border-muted/20 ${project.gradient} transform transition-all duration-500 hover:scale-105 hover:shadow-lg`}
               >
                 <div className="h-full flex flex-col">
                   {project.logo && (
-                    <div className="mb-6 h-32 flex items-center justify-center">
+                    <div className={`${project.showTitle ? 'mb-3' : 'mb-6'} h-32 flex items-center justify-center`}>
                       <img 
                         src={project.logo} 
                         alt={`${project.title} logo`}
-                        className={`w-auto object-contain filter brightness-0 invert opacity-100 ${project.logoClass || 'h-32'}`} 
+                        className={`w-auto object-contain opacity-100 ${project.preserveLogoColor ? '' : 'filter brightness-0 invert'} ${project.logoClass || 'h-32'}`} 
                       />
                     </div>
                   )}
-                  {!project.logo && (
-                    <h3 className={`text-2xl font-bold mb-3 ${project.title === "Hypermails.ai" || project.title === "Rylei.ai" ? "text-4xl" : "text-xl"}`}>{project.title}</h3>
+                  {(!project.logo || project.showTitle) && (
+                    <h3 className={`font-bold mb-3 ${project.titleClass || 'text-2xl'}`}>{project.title}</h3>
                   )}
                   <p className="text-foreground/70 mb-6 flex-grow">{project.description}</p>
                   <a 
