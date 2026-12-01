@@ -13,7 +13,7 @@ export const dict = {
     },
     nav: { work: 'Proyectos', about: 'Sobre mí', music: 'Música', contact: 'Contacto', write: 'Escríbeme', menu: 'Menú', close: 'Cerrar', skip: 'Saltar al contenido', lang: 'Idioma' },
     hero: {
-      line: 'Fundo empresas de inteligencia artificial en Madrid. El resto del tiempo, música.',
+      line: 'Fundo empresas de inteligencia artificial en Madrid. El resto del tiempo, familia, amigos y música.',
       primary: 'Ver proyectos',
       secondary: 'Escríbeme',
       facts: [
@@ -106,7 +106,7 @@ export const dict = {
     },
     nav: { work: 'Work', about: 'About', music: 'Music', contact: 'Contact', write: 'Get in touch', menu: 'Menu', close: 'Close', skip: 'Skip to content', lang: 'Language' },
     hero: {
-      line: 'I build artificial intelligence companies in Madrid. The rest of the time, music.',
+      line: 'I build artificial intelligence companies in Madrid. The rest of the time, family, friends and music.',
       primary: 'See the work',
       secondary: 'Get in touch',
       facts: [
