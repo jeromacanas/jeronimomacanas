@@ -1,6 +1,7 @@
 import React from 'react';
 import { renderToString } from 'react-dom/server';
 import Index from './pages/Index';
+import NotFound from './pages/NotFound';
 import { dict, pathFor, SITE, type Lang } from './i18n';
 import { structuredData } from './seo';
 
@@ -13,4 +14,8 @@ export function render(lang: Lang) {
 
 export function meta(lang: Lang) {
   return { ...dict[lang].meta, url: `${SITE}${pathFor(lang)}`, jsonld: structuredData(lang) };
+}
+
+export function renderNotFound() {
+  return renderToString(<NotFound />);
 }

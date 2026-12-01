@@ -1,7 +1,7 @@
 import React from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
-import App from './App.tsx';
 import Index from './pages/Index';
+import NotFound from './pages/NotFound';
 import { detectLang, langFromPath } from './i18n';
 import './index.css';
 
@@ -17,7 +17,9 @@ if (pathLang) {
     root.textContent = '';
     createRoot(root).render(<Index lang={lang} />);
   }
+} else if (root.hasChildNodes()) {
+  // Any other path is Firebase's 404.html, prerendered at build time.
+  hydrateRoot(root, <NotFound />);
 } else {
-  root.textContent = '';
-  createRoot(root).render(<App />);
+  createRoot(root).render(<NotFound />);
 }
