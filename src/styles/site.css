@@ -633,6 +633,107 @@ p {
   color: var(--muted);
 }
 
+.skills {
+  margin-top: clamp(72px, 9vw, 128px);
+}
+.skills__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 32px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+.skills__title {
+  font-size: var(--fs-l);
+  margin: 0;
+}
+.skills__sub {
+  margin: 0;
+  color: var(--muted);
+}
+.tiers {
+  border-top: 1px solid var(--line);
+}
+.tier {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(16px, 2vw, 32px);
+  row-gap: 14px;
+  padding: clamp(24px, 2.6vw, 36px) 0;
+  border-bottom: 1px solid var(--line);
+}
+.tier__k {
+  grid-column: 1 / span 2;
+  margin: 0;
+  padding-top: 0.3em;
+  font-size: var(--fs-small);
+  font-weight: 400;
+  color: var(--muted);
+}
+.tier__items {
+  grid-column: 3 / -1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  column-gap: clamp(16px, 2vw, 32px);
+  row-gap: 16px;
+}
+.tier[data-level='1'] .tier__items {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.15rem + 1vw, 2.125rem);
+  line-height: 1.12;
+}
+.tier[data-level='2'] .tier__items {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.05rem + 0.55vw, 1.5rem);
+  line-height: 1.2;
+}
+.tier[data-level='3'] .tier__items {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  row-gap: 28px;
+}
+.group__k {
+  margin: 0 0 10px;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  color: var(--ink);
+}
+.group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--muted);
+}
+.group li + li {
+  margin-top: 6px;
+}
+
+@media (max-width: 1080px) {
+  .tier[data-level='1'] .tier__items,
+  .tier[data-level='2'] .tier__items,
+  .tier[data-level='3'] .tier__items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .tier__k,
+  .tier__items {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 480px) {
+  .tier[data-level='1'] .tier__items,
+  .tier[data-level='2'] .tier__items {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* music */
 
 .music {

@@ -17,7 +17,7 @@ const dict = {
       facts: [
         ['CEO y Chief AI Officer', 'JUMP AI Technologies'],
         ['Más de 20 años', 'creando empresas tecnológicas'],
-        ['Formación ejecutiva', 'MIT y Stanford'],
+        ['Ingeniero Industrial', 'ETSII Madrid, con formación ejecutiva en MIT y Stanford'],
       ],
       portraitAlt: 'Retrato de Jerónimo Macanás',
     },
@@ -56,11 +56,25 @@ const dict = {
     about: {
       title: 'Estrategia, tecnología y criterio humano.',
       p1: 'Soy cofundador, CEO y Chief AI Officer de JUMP AI Technologies. Llevo más de veinte años lanzando y haciendo crecer empresas tecnológicas, de Silicon Valley a Madrid.',
-      p2: 'Me interesan los productos con ADN tecnológico que resuelven algo real, y los equipos que los construyen.',
+      p2: 'Hoy aplico esa experiencia a la IA: automatizo la operación de mis empresas con agentes, lo que, entre otras mejoras, ha reducido a la mitad el gasto en cloud.',
       rows: [
         ['Ahora', 'JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
         ['Recorrido', 'De Silicon Valley a Madrid', 'Más de 20 años emprendiendo'],
-        ['Formación', 'MIT y Stanford', 'Programas ejecutivos'],
+        ['Formación', 'Ingeniero Industrial', 'ETSII, Universidad Politécnica de Madrid'],
+        ['Ejecutiva', 'MIT y Stanford', 'Programas ejecutivos'],
+      ],
+      skillsTitle: 'Experiencia',
+      skillsSub: 'De lo general a lo concreto.',
+      tiers: [
+        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto e innovación', 'Transformación operativa con IA'] },
+        { k: 'Sectores', items: ['Medios y streaming', 'Vídeo y visión por computador', 'Datos y analítica', 'Seguridad'] },
+      ],
+      stackK: 'Tecnología',
+      stack: [
+        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas (Google ADK)', 'Agentes operativos (GrokBot)', 'LLMs y modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación'] },
+        { k: 'Desarrollo', items: ['Python y FastAPI', 'TypeScript, React y Next.js', 'Swift y Kotlin'] },
+        { k: 'Datos y cloud', items: ['Google Cloud y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
+        { k: 'Herramientas', items: ['Claude Code', 'Cursor'] },
       ],
     },
     music: {
@@ -91,7 +105,7 @@ const dict = {
       facts: [
         ['CEO and Chief AI Officer', 'JUMP AI Technologies'],
         ['20+ years', 'building technology companies'],
-        ['Executive education', 'MIT and Stanford'],
+        ['Industrial Engineer', 'ETSII Madrid, executive education at MIT and Stanford'],
       ],
       portraitAlt: 'Portrait of Jerónimo Macanás',
     },
@@ -130,11 +144,25 @@ const dict = {
     about: {
       title: 'Strategy, technology and human judgement.',
       p1: "I'm co-founder, CEO and Chief AI Officer at JUMP AI Technologies. For more than twenty years I've launched and grown technology companies, from Silicon Valley to Madrid.",
-      p2: 'I care about products with technology in their DNA that solve something real, and about the teams who build them.',
+      p2: 'Today I apply that experience to AI: I run much of my companies’ operations with agents, which, among other gains, has halved our cloud spend.',
       rows: [
         ['Now', 'JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
         ['Path', 'Silicon Valley to Madrid', '20+ years as a founder'],
-        ['Education', 'MIT and Stanford', 'Executive programmes'],
+        ['Education', 'Industrial Engineer', 'ETSII, Universidad Politécnica de Madrid'],
+        ['Executive', 'MIT and Stanford', 'Executive programmes'],
+      ],
+      skillsTitle: 'Experience',
+      skillsSub: 'From broad to specific.',
+      tiers: [
+        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy and innovation', 'AI-driven operational transformation'] },
+        { k: 'Sectors', items: ['Media and streaming', 'Video and computer vision', 'Data and analytics', 'Security'] },
+      ],
+      stackK: 'Technology',
+      stack: [
+        { k: 'Artificial intelligence', items: ['Agentic architectures (Google ADK)', 'Operations agents (GrokBot)', 'LLMs and local open-source models (Gemma)', 'Semantic search and recommendation'] },
+        { k: 'Development', items: ['Python and FastAPI', 'TypeScript, React and Next.js', 'Swift and Kotlin'] },
+        { k: 'Data and cloud', items: ['Google Cloud and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
+        { k: 'Tools', items: ['Claude Code', 'Cursor'] },
       ],
     },
     music: {
