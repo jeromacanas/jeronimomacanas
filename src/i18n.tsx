@@ -56,7 +56,7 @@ const dict = {
     about: {
       title: 'Estrategia, tecnología y criterio humano.',
       p1: 'Soy cofundador, CEO y Chief AI Officer de JUMP AI Technologies. Llevo más de veinte años lanzando y haciendo crecer empresas tecnológicas, de Silicon Valley a Madrid.',
-      p2: 'Me interesan los productos con ADN tecnológico que resuelven algo real, y los equipos que los construyen.',
+      p2: 'Hoy aplico esa experiencia a la IA: automatizo la operación de mis empresas con agentes, lo que, entre otras mejoras, ha reducido a la mitad el gasto en cloud.',
       rows: [
         ['Ahora', 'JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
         ['Recorrido', 'De Silicon Valley a Madrid', 'Más de 20 años emprendiendo'],
@@ -65,11 +65,16 @@ const dict = {
       ],
       skillsTitle: 'Experiencia',
       skillsSub: 'De lo general a lo concreto.',
-      stat: { value: '−50 %', label: 'de gasto en cloud, recortado con agentes que automatizan la operación de mis empresas.' },
       tiers: [
-        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto', 'Equipos de ingeniería y datos', 'Automatización de empresas con agentes'] },
-        { k: 'Ámbitos', items: ['Medios, streaming y TV', 'Vídeo y visión por computador', 'Datos y analítica de negocio', 'Seguridad y videovigilancia', 'Apps de consumo y educación'] },
-        { k: 'Tecnología', items: ['Arquitecturas agénticas y Google ADK', 'Agentes operativos con GrokBot', 'Agentes de IA y LLMs', 'Modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación', 'Python y FastAPI', 'TypeScript, React y Next.js', 'Swift (iOS) y Kotlin (Android)', 'BigQuery y SQL', 'PostgreSQL y Supabase', 'Google Cloud, Cloud Run y Firebase', 'Docker y Terraform', 'Cumplimiento RGPD en la nube', 'Desarrollo con Claude Code y Cursor'] },
+        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto e innovación', 'Transformación operativa con IA'] },
+        { k: 'Sectores', items: ['Medios y streaming', 'Vídeo y visión por computador', 'Datos y analítica', 'Seguridad'] },
+      ],
+      stackK: 'Tecnología',
+      stack: [
+        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas (Google ADK)', 'Agentes operativos (GrokBot)', 'LLMs y modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación'] },
+        { k: 'Desarrollo', items: ['Python y FastAPI', 'TypeScript, React y Next.js', 'Swift y Kotlin'] },
+        { k: 'Datos y cloud', items: ['Google Cloud y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
+        { k: 'Herramientas', items: ['Claude Code', 'Cursor'] },
       ],
     },
     music: {
@@ -139,7 +144,7 @@ const dict = {
     about: {
       title: 'Strategy, technology and human judgement.',
       p1: "I'm co-founder, CEO and Chief AI Officer at JUMP AI Technologies. For more than twenty years I've launched and grown technology companies, from Silicon Valley to Madrid.",
-      p2: 'I care about products with technology in their DNA that solve something real, and about the teams who build them.',
+      p2: 'Today I apply that experience to AI: I run much of my companies’ operations with agents, which, among other gains, has halved our cloud spend.',
       rows: [
         ['Now', 'JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
         ['Path', 'Silicon Valley to Madrid', '20+ years as a founder'],
@@ -148,11 +153,16 @@ const dict = {
       ],
       skillsTitle: 'Experience',
       skillsSub: 'From broad to specific.',
-      stat: { value: '−50%', label: 'cloud spend, cut with agents that automate how my companies run.' },
       tiers: [
-        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy', 'Engineering and data teams', 'Running companies with AI agents'] },
-        { k: 'Fields', items: ['Media, streaming and TV', 'Video and computer vision', 'Data and business analytics', 'Security and video surveillance', 'Consumer and education apps'] },
-        { k: 'Technology', items: ['Agentic architectures and Google ADK', 'Operations agents with GrokBot', 'AI agents and LLMs', 'Local open-source models (Gemma)', 'Semantic search and recommendation', 'Python and FastAPI', 'TypeScript, React and Next.js', 'Swift (iOS) and Kotlin (Android)', 'BigQuery and SQL', 'PostgreSQL and Supabase', 'Google Cloud, Cloud Run and Firebase', 'Docker and Terraform', 'GDPR compliance in the cloud', 'Building with Claude Code and Cursor'] },
+        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy and innovation', 'AI-driven operational transformation'] },
+        { k: 'Sectors', items: ['Media and streaming', 'Video and computer vision', 'Data and analytics', 'Security'] },
+      ],
+      stackK: 'Technology',
+      stack: [
+        { k: 'Artificial intelligence', items: ['Agentic architectures (Google ADK)', 'Operations agents (GrokBot)', 'LLMs and local open-source models (Gemma)', 'Semantic search and recommendation'] },
+        { k: 'Development', items: ['Python and FastAPI', 'TypeScript, React and Next.js', 'Swift and Kotlin'] },
+        { k: 'Data and cloud', items: ['Google Cloud and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
+        { k: 'Tools', items: ['Claude Code', 'Cursor'] },
       ],
     },
     music: {

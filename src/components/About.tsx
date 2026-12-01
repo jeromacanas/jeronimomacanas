@@ -28,10 +28,6 @@ const About = () => {
           <h3 className="display skills__title">{t.about.skillsTitle}</h3>
           <p className="skills__sub">{t.about.skillsSub}</p>
         </div>
-        <p className="stat">
-          <span className="stat__value">{t.about.stat.value}</span>
-          <span className="stat__label">{t.about.stat.label}</span>
-        </p>
         <div className="tiers">
           {t.about.tiers.map((tier, i) => (
             <div key={tier.k} className="tier" data-level={i + 1}>
@@ -43,6 +39,21 @@ const About = () => {
               </ul>
             </div>
           ))}
+          <div className="tier" data-level="3">
+            <h4 className="tier__k">{t.about.stackK}</h4>
+            <div className="tier__items">
+              {t.about.stack.map((g) => (
+                <div key={g.k} className="group">
+                  <h5 className="group__k">{g.k}</h5>
+                  <ul>
+                    {g.items.map((it) => (
+                      <li key={it}>{it}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>
