@@ -1,14 +1,24 @@
 import React, { useEffect, useState } from 'react';
-import { useLang, type Lang } from '@/i18n';
+import { useLang, pathFor, type Lang } from '@/i18n';
 
 const LangSwitch = () => {
   const { lang, setLang, t } = useLang();
   return (
     <div className="lang" role="group" aria-label={t.nav.lang}>
       {(['es', 'en'] as Lang[]).map((l) => (
-        <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLang(l)} lang={l}>
+        <a
+          key={l}
+          href={pathFor(l)}
+          hrefLang={l}
+          lang={l}
+          aria-current={lang === l ? 'true' : undefined}
+          onClick={(e) => {
+            e.preventDefault();
+            setLang(l);
+          }}
+        >
           {l === 'es' ? 'ES' : 'EN'}
-        </button>
+        </a>
       ))}
     </div>
   );

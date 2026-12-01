@@ -2,7 +2,9 @@ import React, { createContext, useContext, useEffect, useState } from 'react';
 
 export type Lang = 'es' | 'en';
 
-const dict = {
+export const SITE = 'https://jeronimomacanas.com';
+
+export const dict = {
   es: {
     meta: {
       title: 'Jerónimo Macanás · Empresas de IA y música, desde Madrid',
@@ -199,17 +201,30 @@ const LangContext = createContext<{ lang: Lang; t: Dict; setLang: (l: Lang) => v
   setLang: () => {},
 });
 
-export function detectLang(): Lang {
-  if (typeof window === 'undefined') return 'es';
+export const pathFor = (l: Lang) => (l === 'en' ? '/en/' : '/');
+
+export const langFromPath = (pathname: string): Lang | null => {
+  if (pathname === '/' || pathname === '/index.html') return 'es';
+  if (/^\/en\/?(index\.html)?$/.test(pathname)) return 'en';
+  return null;
+};
+
+/**
+ * The language to show on a page whose path says `pathLang`.
+ * An explicit ?lang= wins; on the Spanish home page a saved choice of English wins.
+ * Browser language is not used, so crawlers always get the page the URL names.
+ */
+export function detectLang(pathLang: Lang): Lang {
+  if (typeof window === 'undefined') return pathLang;
   try {
     const url = new URLSearchParams(window.location.search).get('lang');
     if (url === 'es' || url === 'en') return url;
     const saved = window.localStorage.getItem('lang');
-    if (saved === 'es' || saved === 'en') return saved;
+    if (pathLang === 'es' && saved === 'en') return 'en';
   } catch {
     /* storage unavailable */
   }
-  return navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en';
+  return pathLang;
 }
 
 export function LangProvider({ children, initial = 'es' }: { children: React.ReactNode; initial?: Lang }) {
@@ -223,6 +238,14 @@ export function LangProvider({ children, initial = 'es' }: { children: React.Rea
       /* storage unavailable */
     }
   };
+
+  useEffect(() => {
+    const target = pathFor(lang) + window.location.hash;
+    if (window.location.pathname + window.location.search + window.location.hash !== target) {
+      window.history.replaceState(null, '', target);
+    }
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', `${SITE}${pathFor(lang)}`);
+  }, [lang]);
 
   useEffect(() => {
     const t = dict[lang];

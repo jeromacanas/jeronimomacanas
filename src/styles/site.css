@@ -250,24 +250,24 @@ p {
   border: 1px solid var(--line);
   border-radius: 999px;
 }
-.lang button {
+.lang a {
+  display: inline-grid;
+  place-items: center;
   min-width: 40px;
   min-height: 32px;
   padding: 0 10px;
-  border: 0;
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
-  font: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
-  cursor: pointer;
+  text-decoration: none;
   transition: background-color 180ms, color 180ms;
 }
-.lang button:hover {
+.lang a:hover {
   color: var(--ink);
 }
-.lang button[aria-pressed='true'] {
+.lang a[aria-current='true'] {
   background: var(--ink);
   color: var(--bg);
 }
