@@ -3,33 +3,38 @@ import { useLang } from '@/i18n';
 
 const About = () => {
   const { t } = useLang();
+  const a = t.about;
+
   return (
     <section id="about" className="about" aria-labelledby="about-title">
       <div className="wrap about__grid">
-        <h2 id="about-title" className="display about__title">{t.about.title}</h2>
+        <h2 id="about-title" className="display about__title">{a.title}</h2>
         <div className="about__body">
-          <p className="about__lead">{t.about.p1}</p>
-          <p>{t.about.p2}</p>
+          <p className="about__lead">{a.p1}</p>
+          <p>{a.p2}</p>
         </div>
       </div>
-      <div className="wrap">
-        <ul className="rows">
-          {t.about.rows.map(([k, title, sub]) => (
-            <li key={k} className="rows__row">
-              <span className="rows__k">{k}</span>
-              <span className="rows__title">{title}</span>
-              <span className="rows__sub">{sub}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
+
       <div className="wrap skills">
         <div className="skills__head">
-          <h3 className="display skills__title">{t.about.skillsTitle}</h3>
-          <p className="skills__sub">{t.about.skillsSub}</p>
+          <h3 className="display skills__title">{a.skillsTitle}</h3>
+          <p className="skills__sub">{a.skillsSub}</p>
         </div>
+
         <div className="tiers">
-          {t.about.tiers.map((tier, i) => (
+          <div className="tier" data-level="0">
+            <h4 className="tier__k">{a.pathK}</h4>
+            <ul className="tier__items">
+              {a.path.map(([title, sub]) => (
+                <li key={title}>
+                  <span className="path__title">{title}</span>
+                  <span className="path__sub">{sub}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {a.tiers.map((tier, i) => (
             <div key={tier.k} className="tier" data-level={i + 1}>
               <h4 className="tier__k">{tier.k}</h4>
               <ul className="tier__items">
@@ -39,10 +44,11 @@ const About = () => {
               </ul>
             </div>
           ))}
+
           <div className="tier" data-level="3">
-            <h4 className="tier__k">{t.about.stackK}</h4>
+            <h4 className="tier__k">{a.stackK}</h4>
             <div className="tier__items">
-              {t.about.stack.map((g) => (
+              {a.stack.map((g) => (
                 <div key={g.k} className="group">
                   <h5 className="group__k">{g.k}</h5>
                   <ul>
