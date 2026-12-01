@@ -57,11 +57,12 @@ const dict = {
       title: 'Estrategia, tecnología y criterio humano.',
       p1: 'Soy cofundador, CEO y Chief AI Officer de JUMP AI Technologies. Llevo más de veinte años lanzando y haciendo crecer empresas tecnológicas, de Silicon Valley a Madrid.',
       p2: 'Hoy aplico esa experiencia a la IA: automatizo la operación de mis empresas con agentes, lo que, entre otras mejoras, ha reducido a la mitad el gasto en cloud.',
-      rows: [
-        ['Ahora', 'JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
-        ['Recorrido', 'De Silicon Valley a Madrid', 'Más de 20 años emprendiendo'],
-        ['Formación', 'Ingeniero Industrial', 'ETSII, Universidad Politécnica de Madrid'],
-        ['Ejecutiva', 'MIT y Stanford', 'Programas ejecutivos'],
+      pathK: 'Trayectoria',
+      path: [
+        ['JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
+        ['De Silicon Valley a Madrid', 'Más de 20 años emprendiendo'],
+        ['Ingeniero Industrial', 'ETSII, Universidad Politécnica de Madrid'],
+        ['MIT y Stanford', 'Programas ejecutivos'],
       ],
       skillsTitle: 'Experiencia',
       skillsSub: 'De lo general a lo concreto.',
@@ -79,8 +80,12 @@ const dict = {
     },
     music: {
       title: 'La música es mi segundo idioma.',
-      body: 'Compongo, toco en directo y grabo en estudio. Es lo que equilibra todo lo demás, y la razón de que exista Giggy.',
-      player: 'Reproductor de música de Jerónimo Macanás',
+      body: 'Compongo, toco en directo y grabo en estudio con SUNOb, rock alternativo desde Madrid. Es lo que equilibra todo lo demás, y la razón de que exista Giggy.',
+      tracksK: 'Canciones',
+      listen: 'Escuchar en ReverbNation',
+      apple: 'Apple Music',
+      video: 'SUNOb, Bloodgame en directo en la sala Siroco',
+      play: 'Ver el directo',
     },
     contact: {
       title: 'Hablemos.',
@@ -145,11 +150,12 @@ const dict = {
       title: 'Strategy, technology and human judgement.',
       p1: "I'm co-founder, CEO and Chief AI Officer at JUMP AI Technologies. For more than twenty years I've launched and grown technology companies, from Silicon Valley to Madrid.",
       p2: 'Today I apply that experience to AI: I run much of my companies’ operations with agents, which, among other gains, has halved our cloud spend.',
-      rows: [
-        ['Now', 'JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
-        ['Path', 'Silicon Valley to Madrid', '20+ years as a founder'],
-        ['Education', 'Industrial Engineer', 'ETSII, Universidad Politécnica de Madrid'],
-        ['Executive', 'MIT and Stanford', 'Executive programmes'],
+      pathK: 'Background',
+      path: [
+        ['JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
+        ['Silicon Valley to Madrid', '20+ years as a founder'],
+        ['Industrial Engineer', 'ETSII, Universidad Politécnica de Madrid'],
+        ['MIT and Stanford', 'Executive programmes'],
       ],
       skillsTitle: 'Experience',
       skillsSub: 'From broad to specific.',
@@ -167,8 +173,12 @@ const dict = {
     },
     music: {
       title: 'Music is my second language.',
-      body: "I compose, play live and record in the studio. It balances everything else, and it's the reason Giggy exists.",
-      player: 'Music player for Jerónimo Macanás',
+      body: "I compose, play live and record in the studio with SUNOb, alternative rock from Madrid. It balances everything else, and it's the reason Giggy exists.",
+      tracksK: 'Songs',
+      listen: 'Listen on ReverbNation',
+      apple: 'Apple Music',
+      video: 'SUNOb, Bloodgame live at Siroco',
+      play: 'Watch the live set',
     },
     contact: {
       title: "Let's talk.",
@@ -189,7 +199,8 @@ const LangContext = createContext<{ lang: Lang; t: Dict; setLang: (l: Lang) => v
   setLang: () => {},
 });
 
-function initialLang(): Lang {
+export function detectLang(): Lang {
+  if (typeof window === 'undefined') return 'es';
   try {
     const url = new URLSearchParams(window.location.search).get('lang');
     if (url === 'es' || url === 'en') return url;
@@ -201,8 +212,8 @@ function initialLang(): Lang {
   return navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en';
 }
 
-export function LangProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(initialLang);
+export function LangProvider({ children, initial = 'es' }: { children: React.ReactNode; initial?: Lang }) {
+  const [lang, setLangState] = useState<Lang>(initial);
 
   const setLang = (l: Lang) => {
     setLangState(l);

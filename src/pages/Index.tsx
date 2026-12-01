@@ -1,5 +1,5 @@
 import React from 'react';
-import { LangProvider } from '@/i18n';
+import { LangProvider, type Lang } from '@/i18n';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import Projects from '../components/Projects';
@@ -9,8 +9,8 @@ import Contact from '../components/Contact';
 import Footer from '../components/Footer';
 import '../styles/site.css';
 
-const Index = () => (
-  <LangProvider>
+const Index = ({ lang = 'es' }: { lang?: Lang }) => (
+  <LangProvider initial={lang}>
     <div className="site">
       <Header />
       <main id="main">

@@ -26,7 +26,7 @@ const Hero = () => {
             width={1200}
             height={1500}
             alt={t.hero.portraitAlt}
-            fetchPriority="high"
+            {...{ fetchpriority: 'high' }}
           />
         </figure>
       </div>
