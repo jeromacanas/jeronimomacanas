@@ -17,7 +17,7 @@ const dict = {
       facts: [
         ['CEO y Chief AI Officer', 'JUMP AI Technologies'],
         ['Más de 20 años', 'creando empresas tecnológicas'],
-        ['Formación ejecutiva', 'MIT y Stanford'],
+        ['Ingeniero Industrial', 'Formación ejecutiva en MIT y Stanford'],
       ],
       portraitAlt: 'Retrato de Jerónimo Macanás',
     },
@@ -60,7 +60,16 @@ const dict = {
       rows: [
         ['Ahora', 'JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
         ['Recorrido', 'De Silicon Valley a Madrid', 'Más de 20 años emprendiendo'],
-        ['Formación', 'MIT y Stanford', 'Programas ejecutivos'],
+        ['Formación', 'Ingeniero Industrial', 'Universidad Politécnica'],
+        ['Ejecutiva', 'MIT y Stanford', 'Programas ejecutivos'],
+      ],
+      skillsTitle: 'En qué soy bueno',
+      skillsIn: 'Se ve en',
+      skills: [
+        ['Crear y dirigir empresas', 'Estrategia, equipos y crecimiento de empresas tecnológicas, de la idea a la operación.', 'JUMP AI Technologies'],
+        ['IA aplicada a producto', 'Agentes, búsqueda semántica y recomendación que llegan a producción, no a una demo.', 'JUMP Discovery, Giggy'],
+        ['Vídeo y visión por computador', 'Entender qué ocurre en un vídeo, fotograma a fotograma, y convertirlo en datos útiles.', 'VideoIntelligence, JUMP Discovery'],
+        ['Producto de principio a fin', 'Del problema al producto publicado, para empresas, consumidores y familias.', 'Giggy, Islas del Inglés'],
       ],
     },
     music: {
@@ -91,7 +100,7 @@ const dict = {
       facts: [
         ['CEO and Chief AI Officer', 'JUMP AI Technologies'],
         ['20+ years', 'building technology companies'],
-        ['Executive education', 'MIT and Stanford'],
+        ['Industrial Engineer', 'Executive education at MIT and Stanford'],
       ],
       portraitAlt: 'Portrait of Jerónimo Macanás',
     },
@@ -134,7 +143,16 @@ const dict = {
       rows: [
         ['Now', 'JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
         ['Path', 'Silicon Valley to Madrid', '20+ years as a founder'],
-        ['Education', 'MIT and Stanford', 'Executive programmes'],
+        ['Education', 'Industrial Engineer', 'Universidad Politécnica'],
+        ['Executive', 'MIT and Stanford', 'Executive programmes'],
+      ],
+      skillsTitle: 'What I am good at',
+      skillsIn: 'See it in',
+      skills: [
+        ['Building and running companies', 'Strategy, teams and growth for technology companies, from the idea to day-to-day operations.', 'JUMP AI Technologies'],
+        ['AI in real products', 'Agents, semantic search and recommendation that reach production, not just a demo.', 'JUMP Discovery, Giggy'],
+        ['Video and computer vision', 'Understanding what happens in a video, frame by frame, and turning it into useful data.', 'VideoIntelligence, JUMP Discovery'],
+        ['Product, end to end', 'From the problem to a shipped product, for businesses, consumers and families.', 'Giggy, Islas del Inglés'],
       ],
     },
     music: {

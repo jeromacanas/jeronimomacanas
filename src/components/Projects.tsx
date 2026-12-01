@@ -4,13 +4,16 @@ import { useLang } from '@/i18n';
 
 const projects = [
   { key: 'jump', name: 'JUMP Discovery', domain: 'jumpdiscovery.com', url: 'https://www.jumpdiscovery.com', img: 'jumpdiscovery' },
-  { key: 'vi', name: 'VideoIntelligence', domain: 'videointelligence.es', url: 'https://www.videointelligence.es', img: 'videointelligence' },
+  { key: 'vi', name: 'VideoIntelligence', domain: 'videointelligence.es', url: 'https://www.videointelligence.es', img: 'videointelligence', en: { url: 'https://www.videointelligence.es/?lang=en', img: 'videointelligence-en' } },
   { key: 'giggy', name: 'Giggy', domain: 'giggy.es', url: 'https://www.giggy.es', img: 'giggy' },
   { key: 'islas', name: 'Islas del Inglés', domain: 'islasdelingles.es', url: 'https://www.islasdelingles.es', img: 'islasdelingles' },
 ] as const;
 
+type Project = (typeof projects)[number] & { en?: { url: string; img: string } };
+
 const Projects = () => {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const localized = (p: Project) => (lang === 'en' && p.en ? { ...p, ...p.en } : p);
 
   return (
     <section id="work" className="work" aria-labelledby="work-title">
@@ -35,7 +38,8 @@ const Projects = () => {
       </div>
 
       <div className="stack">
-        {projects.map((p, i) => {
+        {projects.map((raw, i) => {
+          const p = localized(raw as Project);
           const copy = t.work.projects[p.key];
           return (
             <article
