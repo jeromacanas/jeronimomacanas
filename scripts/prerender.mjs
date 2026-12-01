@@ -8,7 +8,7 @@ import { dirname, resolve } from 'node:path';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(root, 'dist');
 const template = readFileSync(resolve(dist, 'index.html'), 'utf8');
-const { render, meta, langs, pathFor, SITE } = await import(
+const { render, renderNotFound, meta, langs, pathFor, SITE } = await import(
   pathToFileURL(resolve(root, 'dist-ssr/entry-server.js')).href
 );
 
@@ -42,6 +42,19 @@ for (const lang of langs) {
   mkdirSync(outDir, { recursive: true });
   writeFileSync(resolve(outDir, 'index.html'), html);
   console.log(`prerendered ${pathFor(lang)} (${lang})`);
+}
+
+// 404.html: bilingual, not indexed, no canonical or language alternates.
+{
+  let html = template;
+  html = replaceOnce(html, /<title>[^<]*<\/title>/, '<title>Página no encontrada · Page not found · Jerónimo Macanás</title>', 'title');
+  html = replaceOnce(html, /<meta name="description" content="[^"]*" \/>/, '<meta name="robots" content="noindex" />', 'description');
+  html = html.replace(/\s*<link rel="(canonical|alternate)"[^>]*\/>/g, '');
+  html = html.replace(/\s*<meta property="og:url"[^>]*\/>/, '');
+  html = html.replace(/\s*<link rel="preload" as="image"[^>]*\/>/, '');
+  html = replaceOnce(html, /<div id="root"><\/div>/, `<div id="root">${renderNotFound()}</div>`, 'root');
+  writeFileSync(resolve(dist, '404.html'), html);
+  console.log('prerendered 404.html');
 }
 
 const today = new Date().toISOString().slice(0, 10);
