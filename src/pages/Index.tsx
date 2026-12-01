@@ -1,25 +1,28 @@
-
 import React from 'react';
+import { LangProvider } from '@/i18n';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
-import About from '../components/About';
 import Projects from '../components/Projects';
+import About from '../components/About';
 import Music from '../components/Music';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
+import '../styles/site.css';
 
-const Index = () => {
-  return (
-    <div className="min-h-screen bg-background text-foreground">
+const Index = () => (
+  <LangProvider>
+    <div className="site">
       <Header />
-      <Hero />
-      <About />
-      <Projects />
-      <Music />
-      <Contact />
+      <main id="main">
+        <Hero />
+        <Projects />
+        <About />
+        <Music />
+        <Contact />
+      </main>
       <Footer />
     </div>
-  );
-};
+  </LangProvider>
+);
 
 export default Index;
