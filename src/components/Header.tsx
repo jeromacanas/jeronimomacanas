@@ -1,92 +1,80 @@
+import React, { useEffect, useState } from 'react';
+import { useLang, type Lang } from '@/i18n';
 
-import React, { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+const LangSwitch = () => {
+  const { lang, setLang, t } = useLang();
+  return (
+    <div className="lang" role="group" aria-label={t.nav.lang}>
+      {(['es', 'en'] as Lang[]).map((l) => (
+        <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLang(l)} lang={l}>
+          {l === 'es' ? 'ES' : 'EN'}
+        </button>
+      ))}
+    </div>
+  );
+};
 
 const Header = () => {
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { t } = useLang();
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 10) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : '';
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open]);
+
+  const links = [
+    ['#work', t.nav.work],
+    ['#about', t.nav.about],
+    ['#music', t.nav.music],
+  ];
+
   return (
-    <header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled 
-          ? 'bg-background/90 backdrop-blur-lg shadow-md py-3' 
-          : 'bg-transparent py-5'
-      }`}
-    >
-      <div className="container mx-auto px-4 flex justify-between items-center">
-        <a href="#" className="text-2xl font-bold text-foreground">
-          <span className="text-accent">J</span>erónimo <span className="text-accent">M</span>acanás
-        </a>
-
-        {/* Desktop Navigation */}
-        <nav className="hidden md:flex space-x-8 items-center">
-          <a href="#about" className="text-foreground/80 hover:text-primary transition-colors duration-300">About</a>
-          <a href="#projects" className="text-foreground/80 hover:text-primary transition-colors duration-300">Projects</a>
-          <a href="#music" className="text-foreground/80 hover:text-primary transition-colors duration-300">Music</a>
-          <a href="#contact" className="button-primary">Let's Connect</a>
-        </nav>
-
-        {/* Mobile menu button */}
-        <button 
-          className="md:hidden text-foreground"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
-      </div>
-
-      {/* Mobile Navigation */}
-      {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-lg">
-          <div className="container mx-auto py-4 flex flex-col space-y-4">
-            <a 
-              href="#about" 
-              className="text-foreground/80 hover:text-primary px-4 py-2"
-              onClick={() => setMobileMenuOpen(false)}
+    <>
+      <a className="skip" href="#main">{t.nav.skip}</a>
+      <header className="nav" data-scrolled={scrolled || undefined}>
+        <div className="wrap nav__row">
+          <a href="#top" className="wordmark" aria-label="Jerónimo Macanás">
+            Jerónimo Macanás
+          </a>
+          <nav className="nav__links" aria-label="Principal">
+            {links.map(([href, label]) => (
+              <a key={href} href={href} className="link">{label}</a>
+            ))}
+          </nav>
+          <div className="nav__end">
+            <LangSwitch />
+            <a href="#contact" className="btn btn--ghost nav__cta">{t.nav.write}</a>
+            <button
+              type="button"
+              className="nav__menu"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              onClick={() => setOpen((o) => !o)}
             >
-              About
-            </a>
-            <a 
-              href="#projects" 
-              className="text-foreground/80 hover:text-primary px-4 py-2"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Projects
-            </a>
-            <a 
-              href="#music" 
-              className="text-foreground/80 hover:text-primary px-4 py-2"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Music
-            </a>
-            <a 
-              href="#contact" 
-              className="button-primary mx-4 text-center"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Let's Connect
-            </a>
+              {open ? t.nav.close : t.nav.menu}
+            </button>
           </div>
         </div>
-      )}
-    </header>
+      </header>
+      <div id="mobile-menu" className="sheet" data-open={open || undefined} hidden={!open}>
+        <nav className="wrap sheet__links" aria-label={t.nav.menu}>
+          {[...links, ['#contact', t.nav.contact]].map(([href, label]) => (
+            <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </>
   );
 };
 
