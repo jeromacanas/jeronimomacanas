@@ -17,7 +17,7 @@ const dict = {
       facts: [
         ['CEO y Chief AI Officer', 'JUMP AI Technologies'],
         ['Más de 20 años', 'creando empresas tecnológicas'],
-        ['Ingeniero Industrial', 'Formación ejecutiva en MIT y Stanford'],
+        ['Ingeniero Industrial', 'ETSII Madrid, con formación ejecutiva en MIT y Stanford'],
       ],
       portraitAlt: 'Retrato de Jerónimo Macanás',
     },
@@ -60,16 +60,15 @@ const dict = {
       rows: [
         ['Ahora', 'JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
         ['Recorrido', 'De Silicon Valley a Madrid', 'Más de 20 años emprendiendo'],
-        ['Formación', 'Ingeniero Industrial', 'Universidad Politécnica'],
+        ['Formación', 'Ingeniero Industrial', 'ETSII, Universidad Politécnica de Madrid'],
         ['Ejecutiva', 'MIT y Stanford', 'Programas ejecutivos'],
       ],
-      skillsTitle: 'En qué soy bueno',
-      skillsIn: 'Se ve en',
-      skills: [
-        ['Crear y dirigir empresas', 'Estrategia, equipos y crecimiento de empresas tecnológicas, de la idea a la operación.', 'JUMP AI Technologies'],
-        ['IA aplicada a producto', 'Agentes, búsqueda semántica y recomendación que llegan a producción, no a una demo.', 'JUMP Discovery, Giggy'],
-        ['Vídeo y visión por computador', 'Entender qué ocurre en un vídeo, fotograma a fotograma, y convertirlo en datos útiles.', 'VideoIntelligence, JUMP Discovery'],
-        ['Producto de principio a fin', 'Del problema al producto publicado, para empresas, consumidores y familias.', 'Giggy, Islas del Inglés'],
+      skillsTitle: 'Experiencia',
+      skillsSub: 'De lo general a lo concreto.',
+      tiers: [
+        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto', 'Equipos de ingeniería y datos'] },
+        { k: 'Ámbitos', items: ['Medios, streaming y TV', 'Vídeo y visión por computador', 'Datos y analítica de negocio', 'Seguridad y videovigilancia', 'Apps de consumo y educación'] },
+        { k: 'Tecnología', items: ['Agentes de IA y LLMs', 'Búsqueda semántica y recomendación', 'Python y FastAPI', 'TypeScript, React y Next.js', 'Swift (iOS) y Kotlin (Android)', 'BigQuery y SQL', 'PostgreSQL y Supabase', 'Google Cloud, Cloud Run y Firebase', 'Docker y Terraform', 'Cumplimiento RGPD en la nube', 'Desarrollo con Claude Code'] },
       ],
     },
     music: {
@@ -100,7 +99,7 @@ const dict = {
       facts: [
         ['CEO and Chief AI Officer', 'JUMP AI Technologies'],
         ['20+ years', 'building technology companies'],
-        ['Industrial Engineer', 'Executive education at MIT and Stanford'],
+        ['Industrial Engineer', 'ETSII Madrid, executive education at MIT and Stanford'],
       ],
       portraitAlt: 'Portrait of Jerónimo Macanás',
     },
@@ -143,16 +142,15 @@ const dict = {
       rows: [
         ['Now', 'JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
         ['Path', 'Silicon Valley to Madrid', '20+ years as a founder'],
-        ['Education', 'Industrial Engineer', 'Universidad Politécnica'],
+        ['Education', 'Industrial Engineer', 'ETSII, Universidad Politécnica de Madrid'],
         ['Executive', 'MIT and Stanford', 'Executive programmes'],
       ],
-      skillsTitle: 'What I am good at',
-      skillsIn: 'See it in',
-      skills: [
-        ['Building and running companies', 'Strategy, teams and growth for technology companies, from the idea to day-to-day operations.', 'JUMP AI Technologies'],
-        ['AI in real products', 'Agents, semantic search and recommendation that reach production, not just a demo.', 'JUMP Discovery, Giggy'],
-        ['Video and computer vision', 'Understanding what happens in a video, frame by frame, and turning it into useful data.', 'VideoIntelligence, JUMP Discovery'],
-        ['Product, end to end', 'From the problem to a shipped product, for businesses, consumers and families.', 'Giggy, Islas del Inglés'],
+      skillsTitle: 'Experience',
+      skillsSub: 'From broad to specific.',
+      tiers: [
+        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy', 'Engineering and data teams'] },
+        { k: 'Fields', items: ['Media, streaming and TV', 'Video and computer vision', 'Data and business analytics', 'Security and video surveillance', 'Consumer and education apps'] },
+        { k: 'Technology', items: ['AI agents and LLMs', 'Semantic search and recommendation', 'Python and FastAPI', 'TypeScript, React and Next.js', 'Swift (iOS) and Kotlin (Android)', 'BigQuery and SQL', 'PostgreSQL and Supabase', 'Google Cloud, Cloud Run and Firebase', 'Docker and Terraform', 'GDPR compliance in the cloud', 'Building with Claude Code'] },
       ],
     },
     music: {

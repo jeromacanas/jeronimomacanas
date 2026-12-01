@@ -24,19 +24,22 @@ const About = () => {
         </ul>
       </div>
       <div className="wrap skills">
-        <h3 className="display skills__title">{t.about.skillsTitle}</h3>
-        <ul className="skills__grid">
-          {t.about.skills.map(([title, body, where], i) => (
-            <li key={title} className="skills__item">
-              <span className="skills__num">{String(i + 1).padStart(2, '0')}</span>
-              <h4 className="skills__name">{title}</h4>
-              <p className="skills__body">{body}</p>
-              <p className="skills__where">
-                {t.about.skillsIn} <span>{where}</span>
-              </p>
-            </li>
+        <div className="skills__head">
+          <h3 className="display skills__title">{t.about.skillsTitle}</h3>
+          <p className="skills__sub">{t.about.skillsSub}</p>
+        </div>
+        <div className="tiers">
+          {t.about.tiers.map((tier, i) => (
+            <div key={tier.k} className="tier" data-level={i + 1}>
+              <h4 className="tier__k">{tier.k}</h4>
+              <ul className="tier__items">
+                {tier.items.map((it) => (
+                  <li key={it}>{it}</li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
       </div>
     </section>
   );
