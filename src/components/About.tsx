@@ -28,6 +28,10 @@ const About = () => {
           <h3 className="display skills__title">{t.about.skillsTitle}</h3>
           <p className="skills__sub">{t.about.skillsSub}</p>
         </div>
+        <p className="stat">
+          <span className="stat__value">{t.about.stat.value}</span>
+          <span className="stat__label">{t.about.stat.label}</span>
+        </p>
         <div className="tiers">
           {t.about.tiers.map((tier, i) => (
             <div key={tier.k} className="tier" data-level={i + 1}>

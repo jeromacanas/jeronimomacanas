@@ -652,6 +652,28 @@ p {
   margin: 0;
   color: var(--muted);
 }
+.stat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px clamp(20px, 3vw, 40px);
+  margin: 0;
+  padding: clamp(20px, 2.4vw, 32px) 0;
+  border-top: 1px solid var(--line);
+}
+.stat__value {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 2rem + 5vw, 7.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--signal);
+  font-variant-numeric: tabular-nums;
+}
+.stat__label {
+  max-width: 34ch;
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem);
+  line-height: 1.4;
+}
 .tiers {
   border-top: 1px solid var(--line);
 }

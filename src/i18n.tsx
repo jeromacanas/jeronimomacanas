@@ -65,10 +65,11 @@ const dict = {
       ],
       skillsTitle: 'Experiencia',
       skillsSub: 'De lo general a lo concreto.',
+      stat: { value: '−50 %', label: 'de gasto en cloud, recortado con agentes que automatizan la operación de mis empresas.' },
       tiers: [
-        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto', 'Equipos de ingeniería y datos'] },
+        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto', 'Equipos de ingeniería y datos', 'Automatización de empresas con agentes'] },
         { k: 'Ámbitos', items: ['Medios, streaming y TV', 'Vídeo y visión por computador', 'Datos y analítica de negocio', 'Seguridad y videovigilancia', 'Apps de consumo y educación'] },
-        { k: 'Tecnología', items: ['Agentes de IA y LLMs', 'Búsqueda semántica y recomendación', 'Python y FastAPI', 'TypeScript, React y Next.js', 'Swift (iOS) y Kotlin (Android)', 'BigQuery y SQL', 'PostgreSQL y Supabase', 'Google Cloud, Cloud Run y Firebase', 'Docker y Terraform', 'Cumplimiento RGPD en la nube', 'Desarrollo con Claude Code'] },
+        { k: 'Tecnología', items: ['Arquitecturas agénticas y Google ADK', 'Agentes operativos con GrokBot', 'Agentes de IA y LLMs', 'Modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación', 'Python y FastAPI', 'TypeScript, React y Next.js', 'Swift (iOS) y Kotlin (Android)', 'BigQuery y SQL', 'PostgreSQL y Supabase', 'Google Cloud, Cloud Run y Firebase', 'Docker y Terraform', 'Cumplimiento RGPD en la nube', 'Desarrollo con Claude Code y Cursor'] },
       ],
     },
     music: {
@@ -147,10 +148,11 @@ const dict = {
       ],
       skillsTitle: 'Experience',
       skillsSub: 'From broad to specific.',
+      stat: { value: '−50%', label: 'cloud spend, cut with agents that automate how my companies run.' },
       tiers: [
-        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy', 'Engineering and data teams'] },
+        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy', 'Engineering and data teams', 'Running companies with AI agents'] },
         { k: 'Fields', items: ['Media, streaming and TV', 'Video and computer vision', 'Data and business analytics', 'Security and video surveillance', 'Consumer and education apps'] },
-        { k: 'Technology', items: ['AI agents and LLMs', 'Semantic search and recommendation', 'Python and FastAPI', 'TypeScript, React and Next.js', 'Swift (iOS) and Kotlin (Android)', 'BigQuery and SQL', 'PostgreSQL and Supabase', 'Google Cloud, Cloud Run and Firebase', 'Docker and Terraform', 'GDPR compliance in the cloud', 'Building with Claude Code'] },
+        { k: 'Technology', items: ['Agentic architectures and Google ADK', 'Operations agents with GrokBot', 'AI agents and LLMs', 'Local open-source models (Gemma)', 'Semantic search and recommendation', 'Python and FastAPI', 'TypeScript, React and Next.js', 'Swift (iOS) and Kotlin (Android)', 'BigQuery and SQL', 'PostgreSQL and Supabase', 'Google Cloud, Cloud Run and Firebase', 'Docker and Terraform', 'GDPR compliance in the cloud', 'Building with Claude Code and Cursor'] },
       ],
     },
     music: {
