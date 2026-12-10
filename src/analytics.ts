@@ -5,7 +5,7 @@
  */
 
 /** GA4 measurement ID, e.g. "G-XXXXXXXXXX". Empty disables analytics and the banner. */
-export const GA_ID = '';
+export const GA_ID: string = 'G-GW6XMPV1Y3';
 
 export type Choice = 'granted' | 'denied';
 
