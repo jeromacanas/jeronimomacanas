@@ -7,6 +7,7 @@ import About from '../components/About';
 import Music from '../components/Music';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
+import CookieBanner from '../components/CookieBanner';
 import '../styles/site.css';
 
 const Index = ({ lang = 'es' }: { lang?: Lang }) => (
@@ -21,6 +22,7 @@ const Index = ({ lang = 'es' }: { lang?: Lang }) => (
         <Contact />
       </main>
       <Footer />
+      <CookieBanner />
     </div>
   </LangProvider>
 );
