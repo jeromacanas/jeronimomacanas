@@ -96,7 +96,17 @@ export const dict = {
       copied: 'Copiado',
       copiedToast: 'Correo copiado al portapapeles',
     },
-    footer: { place: 'Madrid', top: 'Volver arriba' },
+    footer: { place: 'Madrid', top: 'Volver arriba', cookies: 'Cookies' },
+    cookies: {
+      label: 'Aviso de cookies',
+      text: 'Uso Google Analytics para saber cuántas personas visitan esta web y qué leen. Solo se activa si aceptas.',
+      details:
+        'Google Analytics guarda las cookies _ga y _ga_* durante un máximo de dos años. Los datos los trata Google, no se usan para publicidad y no se cruzan con otros servicios. Puedes cambiar tu decisión cuando quieras desde «Cookies», al pie de la página.',
+      more: 'Más información',
+      less: 'Menos información',
+      accept: 'Aceptar',
+      reject: 'Rechazar',
+    },
   },
   en: {
     meta: {
@@ -189,7 +199,17 @@ export const dict = {
       copied: 'Copied',
       copiedToast: 'Email copied to clipboard',
     },
-    footer: { place: 'Madrid', top: 'Back to top' },
+    footer: { place: 'Madrid', top: 'Back to top', cookies: 'Cookies' },
+    cookies: {
+      label: 'Cookie notice',
+      text: 'I use Google Analytics to learn how many people visit this site and what they read. It only runs if you accept.',
+      details:
+        'Google Analytics sets the _ga and _ga_* cookies for up to two years. Google processes the data; it is not used for advertising or combined with other services. You can change your choice at any time from "Cookies" at the bottom of the page.',
+      more: 'More information',
+      less: 'Less information',
+      accept: 'Accept',
+      reject: 'Reject',
+    },
   },
 };
 
