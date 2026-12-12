@@ -587,7 +587,7 @@ p {
   margin-bottom: clamp(48px, 6vw, 88px);
 }
 .about__title {
-  grid-column: 1 / span 6;
+  grid-column: 1 / span 7;
   font-size: var(--fs-xl);
   margin: 0;
 }
@@ -1202,4 +1202,8 @@ p {
   .consent {
     animation: none;
   }
+}
+
+.about__line {
+  display: block;
 }

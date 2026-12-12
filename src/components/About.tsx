@@ -8,7 +8,13 @@ const About = () => {
   return (
     <section id="about" className="about" aria-labelledby="about-title">
       <div className="wrap about__grid">
-        <h2 id="about-title" className="display about__title">{a.title}</h2>
+        <h2 id="about-title" className="display about__title">
+          {a.title.split(/(?<=\.)\s+/).map((line) => (
+            <span key={line} className="about__line">
+              {line}
+            </span>
+          ))}
+        </h2>
         <div className="about__body">
           <p className="about__lead">{a.p1}</p>
           <p>{a.p2}</p>
