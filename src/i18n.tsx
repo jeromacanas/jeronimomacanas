@@ -58,7 +58,7 @@ export const dict = {
     about: {
       title: 'Dirijo empresas. Y también las construyo.',
       p1: 'Soy cofundador, CEO y Chief AI Officer de JUMP AI Technologies. Llevo más de veinte años lanzando y haciendo crecer empresas tecnológicas, de Silicon Valley a Madrid.',
-      p2: 'Hoy aplico esa experiencia a la IA: buena parte de la operación de mis empresas ya la llevan agentes.',
+      p2: 'Hoy aplico esa experiencia a la IA: en mis empresas, agentes de IA definen y construyen producto a partir de datos, y se ocupan del go‑to‑market, las redes sociales, la optimización de costes, los despliegues, el análisis de datos, lo legal y la investigación.',
       pathK: 'Trayectoria',
       path: [
         ['JUMP AI Technologies', 'Cofundador, CEO y Chief AI Officer'],
@@ -74,7 +74,7 @@ export const dict = {
       ],
       stackK: 'Tecnología',
       stack: [
-        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas (Google ADK)', 'Agentes operativos (GrokBot)', 'LLMs y modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación'] },
+        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas (Google ADK)', 'Agentes que operan la empresa', 'LLMs y modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación'] },
         { k: 'Desarrollo', items: ['Python y FastAPI', 'TypeScript, React y Next.js', 'Swift y Kotlin'] },
         { k: 'Datos y cloud', items: ['Google Cloud y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
         { k: 'Herramientas', items: ['Claude Code', 'Cursor'] },
@@ -161,7 +161,7 @@ export const dict = {
     about: {
       title: 'I run companies. And I build them, too.',
       p1: "I'm co-founder, CEO and Chief AI Officer at JUMP AI Technologies. For more than twenty years I've launched and grown technology companies, from Silicon Valley to Madrid.",
-      p2: 'Today I apply that experience to AI: agents already run much of my companies’ operations.',
+      p2: 'Today I apply that experience to AI: in my companies, AI agents define and build product from data, and handle go‑to‑market, social media, cost optimisation, deployments, data analysis, legal work and research.',
       pathK: 'Background',
       path: [
         ['JUMP AI Technologies', 'Co-founder, CEO and Chief AI Officer'],
@@ -177,7 +177,7 @@ export const dict = {
       ],
       stackK: 'Technology',
       stack: [
-        { k: 'Artificial intelligence', items: ['Agentic architectures (Google ADK)', 'Operations agents (GrokBot)', 'LLMs and local open-source models (Gemma)', 'Semantic search and recommendation'] },
+        { k: 'Artificial intelligence', items: ['Agentic architectures (Google ADK)', 'Agents that run the company', 'LLMs and local open-source models (Gemma)', 'Semantic search and recommendation'] },
         { k: 'Development', items: ['Python and FastAPI', 'TypeScript, React and Next.js', 'Swift and Kotlin'] },
         { k: 'Data and cloud', items: ['Google Cloud and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
         { k: 'Tools', items: ['Claude Code', 'Cursor'] },
