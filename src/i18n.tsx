@@ -75,9 +75,9 @@ export const dict = {
       ],
       stackK: 'Tecnología',
       stack: [
-        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas', 'Agentes que operan la empresa', 'LLMs y modelos open source en local (Gemma)', 'Búsqueda semántica'] },
+        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas', 'Agentes que operan la empresa', 'Gemini en Vertex AI y Claude', 'Gemma en local', 'Servidores MCP', 'Embeddings y búsqueda semántica'] },
         { k: 'Desarrollo', items: ['Python y FastAPI', 'TypeScript, React y Next.js', 'Swift y Kotlin'] },
-        { k: 'Datos y cloud', items: ['Google Cloud: Cloud Run, Vertex AI y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
+        { k: 'Datos y cloud', items: ['Google Cloud: Cloud Run y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
         { k: 'Herramientas', items: ['Claude Code', 'Cursor'] },
       ],
     },
@@ -179,9 +179,9 @@ export const dict = {
       ],
       stackK: 'Technology',
       stack: [
-        { k: 'Artificial intelligence', items: ['Agentic architectures', 'Agents that run the company', 'LLMs and local open-source models (Gemma)', 'Semantic search'] },
+        { k: 'Artificial intelligence', items: ['Agentic architectures', 'Agents that run the company', 'Gemini on Vertex AI and Claude', 'Gemma, run locally', 'MCP servers', 'Embeddings and semantic search'] },
         { k: 'Development', items: ['Python and FastAPI', 'TypeScript, React and Next.js', 'Swift and Kotlin'] },
-        { k: 'Data and cloud', items: ['Google Cloud: Cloud Run, Vertex AI and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
+        { k: 'Data and cloud', items: ['Google Cloud: Cloud Run and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
         { k: 'Tools', items: ['Claude Code', 'Cursor'] },
       ],
     },
