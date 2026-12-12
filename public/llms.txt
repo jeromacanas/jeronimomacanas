@@ -13,7 +13,7 @@ Emprendedor e ingeniero en Madrid. Cofundador, CEO y Chief AI Officer de JUMP AI
 
 ## Experience
 
-- Leadership: founding and running technology companies; product strategy and innovation; AI-driven operational transformation. Runs much of his companies' operations with AI agents, which has halved their cloud spend.
+- Leadership: founding and running technology companies; product strategy and innovation; AI-driven operational transformation. Runs much of his companies' operations with AI agents.
 - Sectors: media and streaming; video and computer vision; data and analytics; security.
 - Artificial intelligence: agentic architectures (Google ADK); operations agents (GrokBot); LLMs and local open-source models (Gemma); semantic search and recommendation.
 - Development: Python and FastAPI; TypeScript, React and Next.js; Swift and Kotlin; built with Claude Code and Cursor.
