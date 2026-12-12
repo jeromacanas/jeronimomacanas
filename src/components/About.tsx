@@ -41,7 +41,7 @@ const About = () => {
           </div>
 
           {a.tiers.map((tier, i) => (
-            <div key={tier.k} className="tier" data-level={i + 1}>
+            <div key={tier.k} className="tier" data-level={Math.min(i + 1, 2)}>
               <h4 className="tier__k">{tier.k}</h4>
               <ul className="tier__items">
                 {tier.items.map((it) => (
