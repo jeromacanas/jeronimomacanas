@@ -13,11 +13,13 @@ Emprendedor e ingeniero en Madrid. Cofundador, CEO y Chief AI Officer de JUMP AI
 
 ## Experience
 
-- Leadership: founding and running technology companies; product strategy and innovation; AI-driven operational transformation. In his companies, AI agents define and build product from data, and handle go-to-market, social media, cost optimisation, deployments, data analysis, legal work and research.
-- Sectors: media and streaming; video and computer vision; data and analytics; security.
-- Artificial intelligence: agentic architectures (Google ADK); agents that run the company; LLMs and local open-source models (Gemma); semantic search and recommendation.
+- Builds as well as leads: recommendation systems for streaming and TV platforms, large-scale video analysis and the data pipelines that feed them, mostly on Google Cloud.
+- Leadership: founding and running technology companies; deciding what to build from data; running companies with AI agents. In his companies, AI agents define and build product from data, and handle go-to-market, social media, cost optimisation, deployments, data analysis, legal work and research.
+- Sectors: media, streaming and TV; security and video surveillance; live music; education.
+- Expertise: content recommendation systems; optimising video analysis; advanced data pipelines; Google Cloud in depth.
+- Artificial intelligence: agentic architectures; agents that run the company; Gemini on Vertex AI and Claude; Gemma, run locally; MCP servers; embeddings and semantic search.
 - Development: Python and FastAPI; TypeScript, React and Next.js; Swift and Kotlin; built with Claude Code and Cursor.
-- Data and cloud: Google Cloud and Firebase; BigQuery and PostgreSQL; Docker and Terraform; GDPR compliance in the cloud.
+- Data and cloud: Google Cloud (Cloud Run, Firebase); BigQuery and PostgreSQL; Docker and Terraform; GDPR compliance in the cloud.
 
 ## Music
 

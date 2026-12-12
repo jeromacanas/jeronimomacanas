@@ -57,7 +57,7 @@ export const dict = {
     },
     about: {
       title: 'Dirijo empresas. Y también las construyo.',
-      p1: 'Soy cofundador, CEO y Chief AI Officer de JUMP AI Technologies. Llevo más de veinte años lanzando y haciendo crecer empresas tecnológicas, de Silicon Valley a Madrid.',
+      p1: 'Llevo más de veinte años creando empresas de tecnología, y sigo metiendo las manos en el código. He construido sistemas de recomendación para plataformas de streaming y televisión, análisis de vídeo a gran escala y los pipelines de datos que los alimentan, casi siempre sobre Google Cloud.',
       p2: 'Hoy aplico esa experiencia a la IA: en mis empresas, agentes de IA definen y construyen producto a partir de datos, y se ocupan del go‑to‑market, las redes sociales, la optimización de costes, los despliegues, el análisis de datos, lo legal y la investigación.',
       pathK: 'Trayectoria',
       path: [
@@ -69,14 +69,15 @@ export const dict = {
       skillsTitle: 'Experiencia',
       skillsSub: 'De lo general a lo concreto.',
       tiers: [
-        { k: 'Dirección', items: ['Creación y dirección de empresas tecnológicas', 'Estrategia de producto e innovación', 'Transformación operativa con IA'] },
-        { k: 'Sectores', items: ['Medios y streaming', 'Vídeo y visión por computador', 'Datos y analítica', 'Seguridad'] },
+        { k: 'Dirección', items: ['Fundar y dirigir empresas de tecnología', 'Decidir qué construir a partir de datos', 'Operar empresas con agentes de IA'] },
+        { k: 'Sectores', items: ['Medios, streaming y TV', 'Seguridad y videovigilancia', 'Música en directo', 'Educación'] },
+        { k: 'Especialidad', items: ['Sistemas de recomendación de contenido', 'Optimización del análisis de vídeo', 'Pipelines de datos avanzados', 'Google Cloud a fondo'] },
       ],
       stackK: 'Tecnología',
       stack: [
-        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas (Google ADK)', 'Agentes que operan la empresa', 'LLMs y modelos open source en local (Gemma)', 'Búsqueda semántica y recomendación'] },
+        { k: 'Inteligencia artificial', items: ['Arquitecturas agénticas', 'Agentes que operan la empresa', 'Gemini en Vertex AI y Claude', 'Gemma en local', 'Servidores MCP', 'Embeddings y búsqueda semántica'] },
         { k: 'Desarrollo', items: ['Python y FastAPI', 'TypeScript, React y Next.js', 'Swift y Kotlin'] },
-        { k: 'Datos y cloud', items: ['Google Cloud y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
+        { k: 'Datos y cloud', items: ['Google Cloud: Cloud Run y Firebase', 'BigQuery y PostgreSQL', 'Docker y Terraform', 'RGPD en la nube'] },
         { k: 'Herramientas', items: ['Claude Code', 'Cursor'] },
       ],
     },
@@ -160,7 +161,7 @@ export const dict = {
     },
     about: {
       title: 'I run companies. And I build them, too.',
-      p1: "I'm co-founder, CEO and Chief AI Officer at JUMP AI Technologies. For more than twenty years I've launched and grown technology companies, from Silicon Valley to Madrid.",
+      p1: "I've been building technology companies for more than twenty years, and I still get my hands into the code. I've built recommendation systems for streaming and TV platforms, large-scale video analysis and the data pipelines that feed them, mostly on Google Cloud.",
       p2: 'Today I apply that experience to AI: in my companies, AI agents define and build product from data, and handle go‑to‑market, social media, cost optimisation, deployments, data analysis, legal work and research.',
       pathK: 'Background',
       path: [
@@ -172,14 +173,15 @@ export const dict = {
       skillsTitle: 'Experience',
       skillsSub: 'From broad to specific.',
       tiers: [
-        { k: 'Leadership', items: ['Founding and running technology companies', 'Product strategy and innovation', 'AI-driven operational transformation'] },
-        { k: 'Sectors', items: ['Media and streaming', 'Video and computer vision', 'Data and analytics', 'Security'] },
+        { k: 'Leadership', items: ['Founding and running technology companies', 'Deciding what to build from data', 'Running companies with AI agents'] },
+        { k: 'Sectors', items: ['Media, streaming and TV', 'Security and video surveillance', 'Live music', 'Education'] },
+        { k: 'Expertise', items: ['Content recommendation systems', 'Optimising video analysis', 'Advanced data pipelines', 'Google Cloud in depth'] },
       ],
       stackK: 'Technology',
       stack: [
-        { k: 'Artificial intelligence', items: ['Agentic architectures (Google ADK)', 'Agents that run the company', 'LLMs and local open-source models (Gemma)', 'Semantic search and recommendation'] },
+        { k: 'Artificial intelligence', items: ['Agentic architectures', 'Agents that run the company', 'Gemini on Vertex AI and Claude', 'Gemma, run locally', 'MCP servers', 'Embeddings and semantic search'] },
         { k: 'Development', items: ['Python and FastAPI', 'TypeScript, React and Next.js', 'Swift and Kotlin'] },
-        { k: 'Data and cloud', items: ['Google Cloud and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
+        { k: 'Data and cloud', items: ['Google Cloud: Cloud Run and Firebase', 'BigQuery and PostgreSQL', 'Docker and Terraform', 'GDPR in the cloud'] },
         { k: 'Tools', items: ['Claude Code', 'Cursor'] },
       ],
     },
