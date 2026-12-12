@@ -56,7 +56,7 @@ export const dict = {
       },
     },
     about: {
-      title: 'Estrategia, tecnología y criterio humano.',
+      title: 'Dirijo empresas. Y también las construyo.',
       p1: 'Soy cofundador, CEO y Chief AI Officer de JUMP AI Technologies. Llevo más de veinte años lanzando y haciendo crecer empresas tecnológicas, de Silicon Valley a Madrid.',
       p2: 'Hoy aplico esa experiencia a la IA: buena parte de la operación de mis empresas ya la llevan agentes.',
       pathK: 'Trayectoria',
@@ -159,7 +159,7 @@ export const dict = {
       },
     },
     about: {
-      title: 'Strategy, technology and human judgement.',
+      title: 'I run companies. And I build them, too.',
       p1: "I'm co-founder, CEO and Chief AI Officer at JUMP AI Technologies. For more than twenty years I've launched and grown technology companies, from Silicon Valley to Madrid.",
       p2: 'Today I apply that experience to AI: agents already run much of my companies’ operations.',
       pathK: 'Background',
